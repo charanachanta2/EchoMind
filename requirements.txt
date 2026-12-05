@@ -1,0 +1,4 @@
+# Core server uses only the standard library.
+# The trained emotion / blind-spot models need these:
+scikit-learn>=1.3
+numpy

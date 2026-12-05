@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voice Companion · Prototype</title>
+<style>
+:root{--bg:#0b1020;--text:#edf3ff;--muted:#9baac4;--line:#2a3854;--accent:#80e0c0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1000px 500px at 80% -20%,#1d3d58 0,transparent 65%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1180px;margin:auto;padding:30px 20px 50px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}.brand{display:flex;gap:12px;align-items:center}.logo{height:44px;width:44px;border-radius:14px;background:linear-gradient(135deg,#80e0c0,#8bb8ff);color:#091321;display:grid;place-items:center;font-weight:900;font-size:20px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--accent);font-weight:800}.brand h1{font-size:20px;margin:1px 0 0}.pill{border:1px solid #35624f;color:#a8f0d5;background:#112d2a;padding:7px 11px;border-radius:99px;font-size:12px}
+.hero{margin:18px 0 25px}.hero h2{font-size:clamp(27px,4vw,42px);line-height:1.12;letter-spacing:-.04em;margin:0 0 12px;max-width:760px}.hero p{color:var(--muted);max-width:740px;margin:0}
+.grid{display:grid;grid-template-columns:minmax(300px,.86fr) minmax(0,1.14fr);gap:18px;align-items:start}.panel{background:linear-gradient(180deg,rgba(22,34,56,.96),rgba(15,24,42,.98));border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 18px 60px #0002}.panel h3{margin:0 0 4px;font-size:17px}.sub{color:var(--muted);font-size:13px;margin:0 0 18px}label{display:block;font-size:13px;color:#d7e1f2;font-weight:650;margin:16px 0 8px}textarea,select{width:100%;border:1px solid #35445f;background:#0b1426;color:var(--text);border-radius:12px;padding:12px 13px;font:inherit;outline:none}textarea{min-height:145px;resize:vertical}textarea:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px #80e0c022}.hint{font-size:12px;color:var(--muted);margin-top:6px}.actions{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}button{border:0;border-radius:12px;padding:11px 16px;font:inherit;font-weight:750;cursor:pointer}.primary{background:var(--accent);color:#071821;flex:1}.secondary{background:#202d45;color:#dbe7fb;border:1px solid #35445f}.check{display:flex;gap:9px;align-items:center;color:var(--muted);font-size:13px;margin-top:14px}.check input{accent-color:var(--accent)}.voicebox{border:1px solid #35445f;background:#0b1426;border-radius:13px;padding:13px;margin-top:10px}.voiceactions{display:flex;gap:8px;flex-wrap:wrap}.voiceactions button{flex:1;min-width:125px}.voice-status{font-size:12px;color:var(--muted);margin-top:8px}.voice-meter{height:6px;background:#26344d;border-radius:9px;overflow:hidden;margin-top:8px}.voice-meter span{display:block;height:100%;width:0;background:linear-gradient(90deg,#80e0c0,#8bb8ff);transition:width .12s}
+.placeholder{min-height:460px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--muted);padding:25px}.orb{height:76px;width:76px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#a9f6df,#3b8194 70%);color:#071821;font-size:30px;margin-bottom:18px;box-shadow:0 0 55px #80e0c033}.placeholder h3{color:var(--text);font-size:20px}.result{display:none}.result.show{display:block}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}.metric{background:#0b1426;border:1px solid var(--line);border-radius:13px;padding:13px}.metric small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em}.metric strong{display:block;margin-top:5px;font-size:16px;text-transform:capitalize}.section{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}.section h4{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:#b7c8e2}.tags{display:flex;flex-wrap:wrap;gap:7px}.tag{padding:6px 9px;border:1px solid #475574;border-radius:99px;background:#1b2a43;font-size:12px}.tag.green{border-color:#356c5a;background:#12382f;color:#a8f0d5}.finding{padding:13px;border:1px solid var(--line);background:#0c1527;border-radius:12px;margin:9px 0}.finding-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.finding-top strong{font-size:13px}.conf{font-size:11px;color:#ffd28a}.finding p{margin:7px 0;color:#c2cfe2;font-size:13px}.finding .question{color:#a9f0d7}.reply{background:linear-gradient(120deg,#133b3a,#172d47);border:1px solid #32685b;padding:17px;border-radius:15px;font-size:15px}.memory{padding:9px 11px;background:#0b1426;border-radius:10px;margin:7px 0;font-size:13px;color:#c8d5e8}.note{font-size:12px;color:var(--muted);margin-top:14px}.status{display:none;padding:10px 12px;border-radius:10px;margin-bottom:12px;background:#3b2529;color:#ffbfc5}.status.show{display:block}.foot{margin-top:20px;color:#71829f;font-size:12px;text-align:center}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.placeholder{min-height:260px}.top{align-items:flex-start}.metrics{grid-template-columns:1fr 1fr}.wrap{padding:20px 13px 35px}}@media(max-width:460px){.pill{display:none}.panel{padding:16px}.metrics{grid-template-columns:1fr 1fr}}
+</style></head><body><main class="wrap">
+<header class="top"><div class="brand"><div class="logo">VC</div><div><div class="eyebrow">Research prototype · Review demo</div><h1>Voice Companion</h1></div></div><div class="pill">● Replies from datasets · Gemini = speech only</div></header>
+<section class="hero"><h2>A companion that listens for emotion and helps you think clearly.</h2><p>Explore the team’s end-to-end concept: emotion signals, multimodal fusion, possible reasoning blind spots, conversation memory, and a supportive follow-up.</p></section>
+<div class="grid"><section class="panel"><h3>Start a conversation</h3><p class="sub">Speak into your microphone. The app transcribes words where browser support is available and estimates vocal delivery from the recorded audio.</p><div id="error" class="status"></div>
+<label for="message">What would you like to talk about?</label><textarea id="message" placeholder="Example: I have three deadlines this week and I don't know how I'll manage it."></textarea><div class="hint">You can also type or edit the transcript manually.</div>
+<div class="voicebox"><div class="voiceactions"><button class="primary" id="record">🎙 Start voice recording</button><button class="secondary" id="clearVoice">Clear recording</button></div><div id="voiceStatus" class="voice-status">Microphone is off. Click Start voice recording and allow microphone access.</div><div class="voice-meter"><span id="voiceMeter"></span></div><div class="hint">With Gemini configured, the recording is sent to Google for audio understanding. Without Gemini, the raw recording stays in your browser and numeric features go to the local app. Browser speech recognition may use your browser provider's speech service.</div></div>
+<label class="check"><input type="checkbox" id="remember" checked> Remember this turn for relevant follow-up</label><label class="check"><input type="checkbox" id="speak" checked> Speak the companion's reply aloud (Gemini voice, browser voice as backup)</label><label class="check"><input type="checkbox" id="live"> Live conversation mode (hands-free: speak, pause, hear the reply, then keep talking)</label><div class="actions"><button class="primary" id="analyze">Analyze conversation →</button><button class="secondary" id="reset">Reset memory</button></div>
+<div class="note">Privacy note: messages stay in this local Python process. Memory clears when you reset or stop the server.</div></section>
+<section class="panel"><div id="empty" class="placeholder"><div class="orb">✦</div><h3>Your conversation analysis appears here</h3><p>Submit a message to see emotion recognition, fusion, blind-spot cues, retrieved memories, and the companion’s response.</p></div>
+<div id="result" class="result"><h3>Conversation analysis</h3><p class="sub" id="intent-line">Reasoning pipeline output</p><div class="metrics"><div class="metric"><small>Text emotion</small><strong id="text-emotion">—</strong></div><div class="metric"><small>Voice delivery estimate</small><strong id="speech-emotion">—</strong></div><div class="metric"><small>Fused emotion</small><strong id="fused-emotion">—</strong></div></div><div class="section"><h4>What the voice sounded like</h4><div id="voiceDetails" class="memory">Record a voice sample to see acoustic features.</div></div>
+<div class="section"><h4>Modality contribution</h4><div class="tags" id="weights"></div></div><div class="section"><h4>Possible reasoning blind spots</h4><div class="tags" id="blindspots"></div><div id="findings"></div></div>
+<div class="section"><h4>Personalized memory</h4><div id="memories"></div></div><div class="section"><h4>Gemini decision</h4><div id="gemini-decision"></div></div><div class="section"><h4>Supportive response</h4><div class="reply" id="reply"></div><p class="note" id="response-tone"></p></div><div class="section"><h4>Prototype status</h4><div id="notes"></div></div></div></section></div>
+<div class="foot">Voice Companion · integrated prototype for academic review · heuristic outputs are research signals, not clinical assessments.</div></main>
+<script>
+const $=id=>document.getElementById(id);
+// If index.html was opened directly (file://), still target the local Python API.
+// app.py explicitly allows this local browser origin through CORS.
+const API_BASE = (location.protocol === 'file:') ? 'http://127.0.0.1:8000' : '';
+function apiUrl(path){ return API_BASE + path; }
+if(location.protocol === 'file:'){ const hint='Page opened as a file. Keep run.bat running; analysis connects to the local server at http://127.0.0.1:8000.'; setTimeout(()=>{ if($('voiceStatus')) $('voiceStatus').textContent=hint; },0); }
+function cap(s){return(s||'').replaceAll('_',' ').replace(/\b\w/g,c=>c.toUpperCase())}function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n}
+function render(d){$('empty').style.display='none';$('result').classList.add('show');$('intent-line').textContent='Intent: '+cap(d.intent)+' · Response style: '+d.response_tone;$('text-emotion').textContent=cap(d.text_emotion.label);$('speech-emotion').textContent=cap(d.speech_emotion.label);$('fused-emotion').textContent=cap(d.fused_emotion.label);
+const w=$('weights');w.replaceChildren();Object.entries(d.fused_emotion.modality_weights).forEach(([k,v])=>w.append(el('span','tag',cap(k)+' · '+Math.round(v*100)+'%')));
+const t=$('blindspots');t.replaceChildren();if(!d.blind_spots.length)t.append(el('span','tag green','No rule matched'));else d.blind_spots.forEach(x=>t.append(el('span','tag',cap(x))));
+const fs=$('findings');fs.replaceChildren();d.findings.forEach(f=>{const c=el('div','finding'),top=el('div','finding-top');top.append(el('strong','',cap(f.label)),el('span','conf',Math.round(f.confidence*100)+'% cue score'));c.append(top,el('p','',f.explanation),el('p','question','Try asking: '+f.question));if(f.premise){c.append(el('p','','Premise: '+f.premise),el('p','','Conclusion: '+f.conclusion))}fs.append(c)});
+const m=$('memories');m.replaceChildren();if(!d.retrieved_memories.length)m.append(el('p','sub','No closely related previous turn found yet.'));else d.retrieved_memories.forEach(x=>m.append(el('div','memory','“'+x.text+'” · relevance '+x.relevance)));
+$('reply').textContent=d.companion_reply;if(d.gemini&&d.gemini.used){$('voiceStatus').textContent='Gemini audio analysis completed ('+d.gemini.model+'). '+(d.gemini.uncertainty||'Please treat emotion as an estimate.')}else if(d.gemini&&d.gemini.status==='not_configured'){$('voiceStatus').textContent='Local analysis used. Add a Gemini API key to enable audio-aware transcription and analysis.'}$('response-tone').textContent='Suggested response style: '+d.response_tone+' · Reply is spoken aloud when the speak option is on.';const vd=$('voiceDetails');if(d.speech_emotion&&d.speech_emotion.features&&Object.keys(d.speech_emotion.features).length){const f=d.speech_emotion.features;vd.textContent=d.speech_emotion.delivery+' · Pitch median '+f.pitch_median_hz+' Hz · pitch variation '+f.pitch_variation_hz+' Hz · energy '+f.rms+' RMS · pace '+f.speaking_rate_wpm+' words/min · '+d.speech_emotion.note}else{vd.textContent=(d.speech_emotion&&d.speech_emotion.note)||'No audio features available.'}const n=$('notes');n.replaceChildren();
+if(d.intervention){const i=d.intervention;n.append(el('div','memory','• Adaptive intervention: '+cap(i.type)+(i.category&&i.category!=='none'?' (focus: '+cap(i.category)+', '+Math.round(i.confidence*100)+'%)':'')+' — '+i.reason))}
+if(d.reflection){const r=d.reflection;n.append(el('div','memory','• Reflection loop: you seem '+(r.state||'to be responding')+' to my earlier question “'+(r.previous_question||'')+'”'+(r.note?' — '+r.note:'')))}
+if(d.follow_up_question)n.append(el('div','memory','• Follow-up question: '+d.follow_up_question));
+if(d.gemini&&d.gemini.reasoner)n.append(el('div','memory','• Gemini reasoner: '+(d.gemini.reasoner.used?'used ('+d.gemini.reasoner.model+') to validate blind spots and write the reply':'not used — '+d.gemini.reasoner.message)));
+d.prototype_notes.forEach(x=>n.append(el('div','memory','• '+x)));const g=$('gemini-decision');g.replaceChildren();const gd=d.gemini_decision||{};
+if(gd.review){const r=gd.review;g.append(el('div','memory','Emotion from words + voice: '+cap(r.emotion||d.fused_emotion.label)+(r.emotion_reason?' — '+r.emotion_reason:'')));
+if(r.dropped&&r.dropped.length)g.append(el('div','memory','Dropped as unsupported: '+r.dropped.map(x=>cap(x.replace(/_/g,' '))).join(', ')));
+if(r.add&&r.add.length)g.append(el('div','memory','Added: '+r.add.map(x=>cap(x.label.replace(/_/g,' '))).join(', ')));
+if(r.note)g.append(el('div','memory',r.note))}
+if(gd.selection&&gd.selection.by==='gemini'){const by=(d.reply_parts||[]).filter(x=>x.chosen_by==='gemini').length;g.append(el('div','memory','Dataset rows chosen by Gemini: '+by+' of '+(d.reply_parts||[]).length))}
+if(!g.children.length)g.append(el('p','sub',gd.error?('Gemini unavailable ('+gd.error+'); using local models and similarity.'):'Gemini is not configured; using local models and similarity.'));
+lastSpeak=speakReply(d.companion_reply)}
+let lastVoiceModel=null,currentAudio=null,lastSpeak=Promise.resolve(),liveHeard=false,lastVoiceAt=0;
+async function speakReply(text){if(!$('speak').checked||!text)return;try{if(currentAudio){currentAudio.pause();currentAudio=null}if(window.speechSynthesis)speechSynthesis.cancel()}catch(e){}
+ try{const r=await fetch(apiUrl('/api/tts'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text})});if(r.ok){const j=await r.json();const a=new Audio('data:audio/wav;base64,'+j.audio_wav_base64);currentAudio=a;const done=new Promise(res=>{a.onended=res;a.onerror=res});await a.play();await done;return}}catch(e){}
+ try{if(window.speechSynthesis){await new Promise(res=>{const u=new SpeechSynthesisUtterance(text);u.lang='en-IN';u.rate=.95;u.onend=res;u.onerror=res;speechSynthesis.speak(u)})}}catch(e){}}
+let mediaRecorder=null, recordedChunks=[], recordedBlob=null, audioStream=null, recognition=null, recordingStartedAt=0, recordingDuration=0, audioContext=null, lastVoiceFeatures=null, meterTimer=null, meterAnalyser=null, meterSource=null, pcmProcessor=null, pcmSilentGain=null, pcmChunks=[], pcmSampleRate=0;
+const SpeechRecognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+function setVoiceStatus(t){$('voiceStatus').textContent=t}
+function stopRecognition(){if(recognition){try{recognition.stop()}catch(e){} recognition=null}}
+$('record').addEventListener('click',async()=>{
+ if(mediaRecorder&&mediaRecorder.state==='recording'){
+  mediaRecorder.stop();stopRecognition();$('record').textContent='Processing recording…';$('record').disabled=true;return;
+ }
+ try{
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia)throw Error('Microphone recording is unavailable in this browser. Try the latest Chrome or Edge.');
+  audioStream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
+  const AC=window.AudioContext||window.webkitAudioContext;audioContext=audioContext||new AC();if(audioContext.state==='suspended')await audioContext.resume();meterAnalyser=audioContext.createAnalyser();meterAnalyser.fftSize=1024;meterSource=audioContext.createMediaStreamSource(audioStream);meterSource.connect(meterAnalyser);
+  // Capture a parallel PCM stream for feature extraction. Some browsers cannot decode MediaRecorder WebM/Opus blobs via decodeAudioData.
+  pcmChunks=[];pcmSampleRate=audioContext.sampleRate;pcmProcessor=audioContext.createScriptProcessor(4096,1,1);pcmSilentGain=audioContext.createGain();pcmSilentGain.gain.value=0;meterSource.connect(pcmProcessor);pcmProcessor.onaudioprocess=e=>{const input=e.inputBuffer.getChannelData(0);pcmChunks.push(new Float32Array(input))};pcmProcessor.connect(pcmSilentGain);pcmSilentGain.connect(audioContext.destination);
+  recordedChunks=[];recordedBlob=null;lastVoiceFeatures=null;lastVoiceModel=null;recordingStartedAt=performance.now();liveHeard=false;lastVoiceAt=performance.now();if($('live').checked)$('message').value='';
+  const mime=MediaRecorder.isTypeSupported('audio/webm;codecs=opus')?'audio/webm;codecs=opus':(MediaRecorder.isTypeSupported('audio/webm')?'audio/webm':'');
+  mediaRecorder=new MediaRecorder(audioStream,mime?{mimeType:mime,audioBitsPerSecond:32000}: {audioBitsPerSecond:32000});
+  mediaRecorder.ondataavailable=e=>{if(e.data&&e.data.size)recordedChunks.push(e.data)};
+  mediaRecorder.onstop=async()=>{
+   recordingDuration=(performance.now()-recordingStartedAt)/1000;
+   recordedBlob=new Blob(recordedChunks,{type:mediaRecorder.mimeType||'audio/webm'});
+   audioStream.getTracks().forEach(t=>t.stop());audioStream=null;
+   clearInterval(meterTimer);$('voiceMeter').style.width='0%';
+   if(pcmProcessor){try{pcmProcessor.disconnect();pcmProcessor.onaudioprocess=null}catch(e){}pcmProcessor=null}if(pcmSilentGain){try{pcmSilentGain.disconnect()}catch(e){}pcmSilentGain=null}
+   try{lastVoiceFeatures=await extractVoiceFeatures(recordedBlob,recordingDuration,pcmChunks,pcmSampleRate);setVoiceStatus('Recording analyzed. '+(SpeechRecognition?'Transcript captured where speech recognition detected words.':'Speech-to-text is unavailable here; check or type the transcript below.')+' Ready to analyze.');}
+   catch(err){lastVoiceFeatures=null;setVoiceStatus('Audio recorded. Browser decoding was unavailable, and PCM fallback failed: '+err.message+'. Gemini can still analyze the original recording when configured; you can also type the transcript.');}
+   $('record').disabled=false;$('record').textContent='🎙 Record again';await transcribeRecording();
+  };
+  mediaRecorder.start(150);$('record').textContent='■ Stop recording';setVoiceStatus('Listening… speak naturally for 3–15 seconds.');
+  const meterData=new Uint8Array(meterAnalyser.fftSize);meterTimer=setInterval(()=>{if(!meterAnalyser)return;meterAnalyser.getByteTimeDomainData(meterData);let sum=0;for(const x of meterData){const v=(x-128)/128;sum+=v*v}const rms=Math.sqrt(sum/meterData.length);$('voiceMeter').style.width=Math.min(100,Math.max(2,rms*350))+'%';const nowT=performance.now();if(rms>0.02){liveHeard=true;lastVoiceAt=nowT}if($('live').checked&&liveHeard&&nowT-lastVoiceAt>1600&&nowT-recordingStartedAt>1500&&mediaRecorder&&mediaRecorder.state==='recording'){setVoiceStatus('Pause detected. Transcribing…');mediaRecorder.stop();stopRecognition();$('record').disabled=true;$('record').textContent='Processing recording…'}if((performance.now()-recordingStartedAt)/1000>=15&&mediaRecorder&&mediaRecorder.state==='recording'){setVoiceStatus('15-second limit reached. Processing recording…');mediaRecorder.stop();stopRecognition();$('record').disabled=true;$('record').textContent='Processing recording…'}},100);
+  if(SpeechRecognition){
+   recognition=new SpeechRecognition();recognition.lang='en-IN';recognition.continuous=true;recognition.interimResults=true;
+   recognition.onresult=e=>{let finalText='', interim='';for(let i=0;i<e.results.length;i++){const r=e.results[i];if(r.isFinal)finalText+=r[0].transcript+' ';else interim+=r[0].transcript+' '}const merged=(finalText+interim).trim();if(merged)$('message').value=merged;};
+   recognition.onerror=e=>setVoiceStatus('Recording audio… speech recognition says: '+e.error+'. Audio feature analysis can still continue; type transcript if needed.');
+   recognition.onend=()=>{};try{recognition.start()}catch(e){}
+  }
+ }catch(e){setVoiceStatus(e.message||'Could not start microphone. Check browser permissions.');$('error').textContent=e.message;$('error').classList.add('show');if(audioStream){audioStream.getTracks().forEach(t=>t.stop());audioStream=null}}
+});
+$('clearVoice').addEventListener('click',()=>{if(mediaRecorder&&mediaRecorder.state==='recording'){mediaRecorder.stop();stopRecognition()}recordedBlob=null;lastVoiceFeatures=null;recordedChunks=[];$('voiceMeter').style.width='0%';setVoiceStatus('Recording cleared. You can type a transcript or record again.');$('record').textContent='🎙 Start voice recording';$('record').disabled=false});
+async function extractVoiceFeatures(blob,duration,rawPcmChunks=[],rawPcmSampleRate=0){
+ const Ctx=window.AudioContext||window.webkitAudioContext;if(!Ctx)throw Error('Web Audio is not supported');
+ audioContext=audioContext||new Ctx();let data,sr;
+ try{const buf=await blob.arrayBuffer();const audio=await audioContext.decodeAudioData(buf);data=audio.getChannelData(0);sr=audio.sampleRate;}
+ catch(decodeError){
+  // Do not decode the MediaRecorder container. Use PCM sampled live from Web Audio instead.
+  if(!rawPcmChunks||!rawPcmChunks.length||!rawPcmSampleRate)throw Error('Browser could not decode this recording and no PCM samples were captured');
+  const total=rawPcmChunks.reduce((n,c)=>n+c.length,0);data=new Float32Array(total);let offset=0;for(const chunk of rawPcmChunks){data.set(chunk,offset);offset+=chunk.length}sr=rawPcmSampleRate;
+ }
+ if(!data.length||!sr)throw Error('Recording contains no usable audio samples');
+ const frame=Math.max(1024,Math.floor(sr*.046)),hop=Math.floor(sr*.10),pitches=[],rmsValues=[];let crossings=0,totalSamples=0;
+ for(let start=0;start+frame<data.length;start+=hop){let sum=0,zc=0;for(let i=0;i<frame;i++){const v=data[start+i];sum+=v*v;if(i>0&&((data[start+i]>=0)!==(data[start+i-1]>=0)))zc++}const rms=Math.sqrt(sum/frame);rmsValues.push(rms);crossings+=zc;totalSamples+=frame;
+  if(rms<.008)continue;const minLag=Math.max(20,Math.floor(sr/350)),maxLag=Math.min(Math.floor(sr/70),Math.floor(frame/2));let bestLag=-1,best=-1;
+  for(let lag=minLag;lag<=maxLag;lag++){let corr=0,den=0;for(let j=0;j<frame-maxLag;j+=3){corr+=data[start+j]*data[start+j+lag];den+=data[start+j]*data[start+j]}const score=den?corr/den:0;if(score>best){best=score;bestLag=lag}}
+  if(bestLag>0&&best>.25)pitches.push(sr/bestLag);
+ }
+ const activeRms=rmsValues.filter(v=>v>.006);const avg=activeRms.reduce((a,b)=>a+b,0)/Math.max(1,activeRms.length);const sorted=pitches.slice().sort((a,b)=>a-b);const median=sorted.length?sorted[Math.floor(sorted.length/2)]:0;const variation=sorted.length?Math.sqrt(sorted.reduce((a,b)=>a+(b-median)**2,0)/sorted.length):0;const transcript=$('message').value.trim();const wpm=duration>0?transcript.split(/\s+/).filter(Boolean).length/(duration/60):0;
+ return {pitch_median_hz:median,pitch_variation_hz:variation,rms:avg,speaking_rate_wpm:wpm,duration_seconds:duration,zero_crossing_rate:totalSamples?crossings/totalSamples:0};
+}
+async function blobToBase64(blob){return await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>{const value=String(reader.result||'');resolve(value.includes(',')?value.split(',',2)[1]:value)};reader.onerror=()=>reject(Error('Could not read the audio recording'));reader.readAsDataURL(blob)})}
+function pcmToWavBlob(chunks,sourceRate,targetRate=16000,maxSeconds=20){
+ if(!chunks||!chunks.length||!sourceRate) return null;
+ const count=chunks.reduce((n,c)=>n+c.length,0);if(!count)return null;
+ // Keep up to the most recent 20 seconds and downsample to 16 kHz mono. This makes the
+ // inline Gemini request small and predictable even if a browser ignores the UI timer.
+ const maxSamples=Math.max(1,Math.floor(sourceRate*maxSeconds));
+ const skip=Math.max(0,count-maxSamples);
+ const source=new Float32Array(count-skip);let offset=0,globalOffset=0;
+ for(const c of chunks){const chunkStart=globalOffset,chunkEnd=globalOffset+c.length;if(chunkEnd>skip){const from=Math.max(0,skip-chunkStart);source.set(c.subarray(from),offset);offset+=c.length-from}globalOffset=chunkEnd}
+ const compactCount=source.length;
+ const outLength=Math.max(1,Math.floor(compactCount*targetRate/sourceRate));const pcm=new DataView(new ArrayBuffer(44+outLength*2));
+ const write=(pos,str)=>{for(let i=0;i<str.length;i++)pcm.setUint8(pos+i,str.charCodeAt(i))};
+ write(0,'RIFF');pcm.setUint32(4,36+outLength*2,true);write(8,'WAVE');write(12,'fmt ');pcm.setUint32(16,16,true);pcm.setUint16(20,1,true);pcm.setUint16(22,1,true);pcm.setUint32(24,targetRate,true);pcm.setUint32(28,targetRate*2,true);pcm.setUint16(32,2,true);pcm.setUint16(34,16,true);write(36,'data');pcm.setUint32(40,outLength*2,true);
+ for(let i=0;i<outLength;i++){const pos=i*sourceRate/targetRate;const lo=Math.floor(pos),hi=Math.min(compactCount-1,lo+1),frac=pos-lo;let v=source[lo]*(1-frac)+source[hi]*frac;v=Math.max(-1,Math.min(1,v));pcm.setInt16(44+i*2,v<0?v*32768:v*32767,true)}
+ return new Blob([pcm.buffer],{type:'audio/wav'});
+}
+async function transcribeRecording(){
+ // Voice -> text by Gemini (speech-to-text only). Browser live transcript stays as fallback.
+ let wav=pcmToWavBlob(pcmChunks,pcmSampleRate);if(!wav&&!recordedBlob)return;if(!wav)wav=recordedBlob;
+ try{setVoiceStatus('Transcribing your voice with Gemini…');const audio_data=await blobToBase64(wav);
+  const r=await fetch(apiUrl('/api/transcribe'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({audio_data,audio_mime:wav.type||'audio/wav'})});
+  const d=await r.json();lastVoiceModel=d.voice_model||null;if(!r.ok&&!d.voice_model)throw Error(d.error||'Transcription failed');
+  if(d.error&&!d.transcript)throw Error(d.error);
+  if(d.transcript){$('message').value=d.transcript;setVoiceStatus('Transcribed by Gemini. Review/edit the text, then click Analyze.')}else setVoiceStatus('No speech was recognised. Try again or type your message.');
+ }catch(e){setVoiceStatus('Gemini transcription unavailable ('+e.message+'). Using the browser transcript if present; you can also type it.')}
+ if($('live').checked){if($('message').value.trim())$('analyze').click();else setTimeout(()=>{if($('live').checked&&!(mediaRecorder&&mediaRecorder.state==='recording'))$('record').click()},600)}
+}
+$('analyze').addEventListener('click',async()=>{const text=$('message').value.trim();$('error').classList.remove('show');if(!text){$('error').textContent='Record your voice (it is transcribed to text) or type a message first.';$('error').classList.add('show');return}
+ $('analyze').disabled=true;$('analyze').textContent='Analyzing…';
+ try{const r=await fetch(apiUrl('/api/analyze'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,voice_features:lastVoiceFeatures,voice_model:lastVoiceModel,remember:$('remember').checked})});const d=await r.json();if(!r.ok)throw Error(d.error||'Request failed');render(d);if($('live').checked){$('analyze').disabled=false;await lastSpeak;if($('live').checked&&!(mediaRecorder&&mediaRecorder.state==='recording'))$('record').click()}}
+ catch(e){$('error').textContent=(e instanceof TypeError||/fetch/i.test(e.message))?'Could not reach the local Voice Companion server. Keep run.bat running, then open http://127.0.0.1:8000. Original error: '+e.message:e.message;$('error').classList.add('show')}
+ finally{$('analyze').disabled=false;$('analyze').textContent='Analyze conversation →'}});
+$('live').addEventListener('change',()=>{if(!$('live').checked&&mediaRecorder&&mediaRecorder.state==='recording')$('record').click()});
+$('reset').addEventListener('click',async()=>{try{await fetch(apiUrl('/api/reset'),{method:'POST'});$('error').classList.remove('show');$('memories').replaceChildren(el('p','sub','Memory has been cleared.'))}catch(e){$('error').textContent='Could not reach the local server. Keep run.bat running and open http://127.0.0.1:8000.';$('error').classList.add('show')}});
+$('message').addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter')$('analyze').click()});window.addEventListener('beforeunload',()=>{try{speechSynthesis.cancel()}catch(e){}stopRecognition();if(audioStream)audioStream.getTracks().forEach(t=>t.stop());if(audioContext)audioContext.close()});
+</script></body></html>

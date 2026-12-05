@@ -1,0 +1,9 @@
+== gold real-text set (baseline)  (n=150) ==
+micro-F1 0.181 | macro-F1 0.125 | samples-F1 0.104 | exact-match 0.160 | hamming-loss 0.211
+label                  prec    rec     f1  support   thr
+unsupported_claim     0.048  0.625  0.089        8  0.40
+logical_leap          0.250  0.100  0.143       10  0.10
+missing_context       0.000  0.000  0.000        1  0.85
+contradiction         0.167  0.250  0.200        4  0.10
+overgeneralization    0.197  0.824  0.318       17  0.25
+ignored_risk          0.000  0.000  0.000        3  0.10

@@ -1,0 +1,179 @@
+kind,emotion,blind_spot,text,cue
+ack,stressed,,That sounds like a lot to carry right now.,
+ack,stressed,,I can hear the pressure in that. Let's slow it down together.,
+ack,stressed,,Deep breath with me. That is a heavy load.,
+ack,stressed,,It makes sense that this feels like too much at once.,
+ack,stressed,,"That sounds really stressful, and I'm glad you said it out loud.",
+ack,sad,,I'm sorry this is weighing on you.,
+ack,sad,,That sounds really heavy. Thank you for trusting me with it.,
+ack,sad,,I can hear how much this hurts.,
+ack,sad,,"That sounds like a tough stretch, and you don't have to rush through it.",
+ack,sad,,I'm here with you on this one.,
+ack,frustrated,,I can hear how frustrating this is.,
+ack,frustrated,,That would get under anyone's skin.,
+ack,frustrated,,"Okay, that sounds properly annoying.",
+ack,frustrated,,Your frustration makes sense. Let's untangle it.,
+ack,frustrated,,"I hear you, that is irritating.",
+ack,happy,,That's lovely to hear!,
+ack,happy,,"Oh, that's wonderful, I'm smiling at this.",
+ack,happy,,Good news deserves a proper celebration.,
+ack,happy,,I love hearing this from you.,
+ack,happy,,"That's a bright spot, enjoy it.",
+ack,neutral,,Thanks for sharing that.,
+ack,neutral,,I'm listening.,
+ack,neutral,,"Okay, I'm with you.",
+ack,neutral,,"Got it, tell me more as you go.",
+ack,neutral,,Thanks for talking this through with me.,
+explain,,logical_leap,That feels like a big jump from what actually happened to where you ended up.,
+explain,,logical_leap,I notice the conclusion travels a long way from the starting point.,
+explain,,logical_leap,The reason and the conclusion may be a few steps apart.,
+explain,,logical_leap,It sounds like one event is being asked to prove something much bigger.,
+question,,logical_leap,What else would need to be true for that conclusion to hold?,
+question,,logical_leap,"If you take just the facts, what do they actually show?",
+question,,logical_leap,"Is there a smaller, simpler explanation that also fits?",
+question,,logical_leap,What is the step in the middle that connects those two things?,
+alt,,logical_leap,Another way to read it is that one event is just one event. What would change if you looked at it that way?,
+alt,,logical_leap,It could be that the conclusion is a guess dressed up as a fact. What would a more modest version sound like?,
+humor,,logical_leap,"Your brain just took the express train to Conclusion Town, and I'd like to check the tickets.",
+humor,,logical_leap,That's quite a leap. Your imagination deserves a gold medal in long jump.,
+explain,,unsupported_claim,"That sounds very sure, and I'm not yet seeing what it rests on.",
+explain,,unsupported_claim,"You sound certain, but the evidence is still a little hidden from me.",
+explain,,unsupported_claim,"It's a confident statement, and I'd like to see the support behind it.",
+question,,unsupported_claim,What fact or example makes you feel sure about that?,
+question,,unsupported_claim,How would you know if you were wrong about this?,
+question,,unsupported_claim,What have you actually seen or heard that points that way?,
+question,,unsupported_claim,"If a friend said this to you, what would you ask them for?",
+alt,,unsupported_claim,It might be a strong hunch rather than a known fact. What would turn the hunch into something you can check?,
+alt,,unsupported_claim,Maybe there's another explanation that fits just as well. What might it be?,
+humor,,unsupported_claim,Your gut is very confident today. Let's see if it brought any receipts.,
+humor,,unsupported_claim,That certainty is impressive. Let's go find its paperwork.,
+explain,,missing_context,It sounds like a piece of the picture might still be missing.,
+explain,,missing_context,There may be something you haven't found out yet that could change things.,
+explain,,missing_context,I wonder if a key fact is still waiting to be discovered.,
+question,,missing_context,What is the most important thing to find out before you decide?,
+question,,missing_context,Who could fill in the part you don't know yet?,
+question,,missing_context,What would you want to know if you had one free question to ask?,
+question,,missing_context,"What do you know for sure, and what are you filling in?",
+alt,,missing_context,Deciding with half the facts is hard on anyone. What's one fact you could gather this week?,
+alt,,missing_context,It may be worth pausing until the missing piece shows up. What would that piece be?,
+humor,,missing_context,"Deciding without the facts is like cooking without tasting. Brave, but risky.",
+humor,,missing_context,Let's send a tiny detective out to find the missing piece first.,
+explain,,contradiction,Two parts of what you said seem to be pulling in different directions.,
+explain,,contradiction,I notice you want two things that might not fit together neatly.,
+explain,,contradiction,Part of you wants one thing and another part wants the opposite.,
+question,,contradiction,Which of those two matters more to you right now?,
+question,,contradiction,How do those two things fit together for you?,
+question,,contradiction,"If you could only keep one of them, which would it be?",
+question,,contradiction,What would it take for both to be true at once?,
+alt,,contradiction,It might be that both wishes are real and they need a trade-off. What would a fair trade look like?,
+alt,,contradiction,Maybe each side is protecting something important. What is each one protecting?,
+humor,,contradiction,It sounds like two of you are arguing in there. Shall I referee?,
+humor,,contradiction,Your head and your plan seem to be in a friendly disagreement.,
+explain,,overgeneralization,Words like always and never might be turning a few moments into a rule.,
+explain,,overgeneralization,A broad word seems to be covering a lot of ground there.,
+explain,,overgeneralization,It sounds like a few hard experiences are being stretched into a general rule.,
+question,,overgeneralization,Can you think of a time when it was different?,
+question,,overgeneralization,"Is it every single time, or does it feel that way right now?",
+question,,overgeneralization,"What would a fair, more specific version of that sentence be?",
+question,,overgeneralization,Who or what is the exception to this?,
+alt,,overgeneralization,It could be that a few real moments are speaking louder than all the others. What do the quieter moments say?,
+alt,,overgeneralization,Maybe it's more often than you'd like rather than always. How does that version feel?,
+humor,,overgeneralization,Always is a very big word. Even my favourite chai isn't always perfect.,
+humor,,overgeneralization,Never and always are drama queens. Let's invite some in-betweens.,
+explain,,ignored_risk,"The exciting part is clear, and I'm wondering about what happens if it doesn't go as planned.",
+explain,,ignored_risk,"I hear the confidence, and I'd also like to give the downside a seat at the table.",
+explain,,ignored_risk,A backup plan might be missing from the picture.,
+question,,ignored_risk,"If this does not work out, what is your backup plan?",
+question,,ignored_risk,"What is the worst realistic outcome, and could you handle it?",
+question,,ignored_risk,What small step could you test before committing everything?,
+question,,ignored_risk,Who could you ask for a second opinion?,
+alt,,ignored_risk,"Taking a chance can be brave, and a safety net can make it braver. What would yours be?",
+alt,,ignored_risk,You could keep the dream and still protect yourself a little. What would that look like?,
+humor,,ignored_risk,"Bold plan! Even trapeze artists like having a net, though.",
+humor,,ignored_risk,"Let's give Plan B a chair, it's feeling left out.",
+explain,,emotional_reasoning,A strong feeling seems to be acting like proof here.,
+explain,,emotional_reasoning,"It feels very true, and feelings can be loud without being facts.",
+explain,,emotional_reasoning,I notice the feeling and the conclusion are holding hands.,
+question,,emotional_reasoning,"Apart from how it feels, what facts point in the same direction?",
+question,,emotional_reasoning,"If a friend felt this way, what would you tell them?",
+question,,emotional_reasoning,What would you think about this on a calmer day?,
+question,,emotional_reasoning,What evidence would you look at if the feeling were quieter?,
+alt,,emotional_reasoning,"Feelings are real, and they are not always a map of what's happening. What does the map say without the feeling?",
+alt,,emotional_reasoning,"Maybe it feels true because it hurts, not because it's accurate. What do you think?",
+humor,,emotional_reasoning,Your feelings are talking really loudly. Let's give the facts a microphone too.,
+humor,,emotional_reasoning,"Feelings are great storytellers, just not always the best fact-checkers.",
+explain,,all_or_nothing,It sounds like the choices are being squeezed into two extremes.,
+explain,,all_or_nothing,"Everything seems to be either perfect or ruined, and real life usually lives in between.",
+explain,,all_or_nothing,I notice there's no middle ground in how you're describing it.,
+question,,all_or_nothing,What would a realistic middle option look like?,
+question,,all_or_nothing,"On a scale instead of yes or no, where does this really land?",
+question,,all_or_nothing,"What part of it is going fine, even if part is not?",
+question,,all_or_nothing,What would good enough look like here?,
+alt,,all_or_nothing,There may be a version that is not perfect and also not a disaster. What does that version look like?,
+alt,,all_or_nothing,One slip rarely cancels everything else. What is still standing?,
+humor,,all_or_nothing,"Perfect or disaster? What about a pleasant, slightly wobbly in-between?",
+humor,,all_or_nothing,Even a dosa that tears a bit still tastes amazing. Let's find your in-between.,
+none,stressed,,Let's break it into one small next step. What feels most urgent?,
+none,stressed,,What is one thing you could do in the next ten minutes to feel lighter?,
+none,stressed,,"If you could drop one item from the list, which one would it be?",
+none,sad,,We can take this one step at a time. What would feel helpful right now?,
+none,sad,,"Would it help to talk about it, or to think about something small and kind for yourself?",
+none,sad,,Is there someone who makes you feel a little better that you could reach out to?,
+none,frustrated,,Let's separate what you can control from what you can't. What happened first?,
+none,frustrated,,What would a small win look like for this situation?,
+none,frustrated,,What do you wish had gone differently?,
+none,happy,,What part of this feels most exciting to you?,
+none,happy,,Who is the first person you want to tell?,
+none,happy,,"What made this possible, and how can you do more of it?",
+none,neutral,,"Would you like to explore it, compare options, or just talk it through?",
+none,neutral,,What's on your mind about it?,
+none,neutral,,What would be most useful for us to look at together?,
+memory,,,Earlier you mentioned that {memory}. Does that connect with this?,
+memory,,,This reminds me of something you said before: {memory}. Do you see a link?,
+memory,,,I'm remembering that {memory}. Is it related?,
+humor,neutral,,"I'm saying this with a smile, because I'm on your side.",
+humor,neutral,,"I ask because I care, not because I'm judging.",
+pair,,unsupported_claim,"That's one possibility — is there another reason she might not have replied yet, like being busy?","She didn't reply to my text, so she must be mad at me."
+pair,,unsupported_claim,A frown could mean a lot of things — do you know for sure it was about your proposal?,"My manager frowned in the meeting, so he definitely hates my proposal."
+pair,,unsupported_claim,"Is there another explanation, like they were just tracking time for the schedule?","The interviewer looked at their watch, so I obviously bombed the interview."
+pair,,unsupported_claim,That's a big conclusion from one moment — could he just be distracted today?,"He didn't say good morning today, so our friendship is over."
+pair,,unsupported_claim,One cancellation is a small sample — has this happened with her before?,"My friend cancelled plans once, so she's an unreliable person."
+pair,,overgeneralization,One quiz doesn't define the whole subject — what specifically felt hard about it?,"I failed one quiz, so I'm just bad at this entire subject."
+pair,,overgeneralization,"Is there another possible reason for this, or does it feel that way because of today specifically?","One coworker was rude, so everyone at this company is toxic."
+pair,,overgeneralization,One decision from one school isn't the whole picture — how many are you applying to?,"I got rejected from one grad school, so no school will ever accept me."
+pair,,overgeneralization,A single bug in a live demo happens to most engineers — does it change how you'd rate your work overall?,"My code broke once during a demo, so I'm a terrible engineer."
+pair,,overgeneralization,How often does this actually happen compared to the times you're on time?,"I was late once this month, so I'm always unreliable."
+pair,,contradiction,Earlier you mentioned being bored some evenings — does that leave any room this week?,"I said I have no time this week, but I also said I'm bored every evening."
+pair,,contradiction,Those two things seem to pull in different directions — which one reflects where things really stand?,"I said the project is basically finished, but I also said three major features are missing."
+pair,,contradiction,It sounds like their reaction might matter more than 'don't care' suggests — is that fair to say?,"I said I don't care what they think, but I've mentioned checking their reaction three times."
+pair,,contradiction,Trusting someone and double-checking can coexist — what's driving the checking?,"I said I trust him completely, but I also said I checked his messages."
+pair,,contradiction,Those two updates seem a little different — how are you actually feeling about the results?,"I said the diet is working great, but I also said I've gained weight this month."
+pair,,logical_leap,A typo and 'careless in everything' feel like a big jump — what actually happened after the presentation?,"My presentation had one typo, so the whole team must think I'm careless in everything I do."
+pair,,logical_leap,Forgetting one date doesn't necessarily say something about the whole friendship — what else has been true this year?,"I forgot one birthday, so I must be a bad friend overall."
+pair,,logical_leap,"A late train is rough, but does it really decide the rest of the week?","The train was late today, so my whole week is going to be a disaster."
+pair,,logical_leap,One comment on one design is a long way from a whole career — what was the comment actually about?,"I got one critical comment on my design, so my career in design is basically over."
+pair,,logical_leap,Two hours of silence and 'falling apart' feel pretty far apart — could something simpler explain it?,"My partner forgot to text back for two hours, so the relationship must be falling apart."
+pair,,missing_context,It might help to look at it from both sides — is there anything you'd have done differently too?,The move was entirely my roommate's fault; I did nothing wrong in the argument.
+pair,,missing_context,Grading can definitely feel unfair sometimes — how much time did you get to prepare beforehand?,My professor is completely unfair; my low grade has nothing to do with my own preparation.
+pair,,missing_context,"Breakups are rarely just one person's doing — is there anything, even small, you'd look at differently?",This breakup is 100% their fault; I don't think I contributed to any of it.
+pair,,missing_context,It's worth considering the whole team's part — was there anything on your end that could have helped too?,The whole team failed the deadline because of one teammate; the rest of us did everything right.
+pair,,missing_context,External factors can matter a lot — is there also a piece of this that's within your control?,My parents are the only reason my plans keep falling apart; I have no part in it.
+pair,,unsupported_claim,"Is it possible something else is on his mind, unrelated to you?","He didn't say good morning today, so he's definitely angry with me."
+pair,,unsupported_claim,What has she done in the past that might say more about how much she values it?,"My friend cancelled our plans once, so she must not value our friendship."
+pair,,unsupported_claim,"Could there be another reason she moved on, like time or calling on others fairly?","The teacher didn't call on me, so she thinks my answers aren't good enough."
+pair,,unsupported_claim,"What else could explain the quietness tonight, besides losing interest?","My partner seemed quiet at dinner, so they must be losing interest in me."
+pair,,overgeneralization,Does one missed birthday really reflect how everyone in your life feels about you?,"One friend forgot my birthday, so nobody in my life actually cares about me."
+pair,,overgeneralization,"Is one quiz enough to judge your overall ability, or could this one be an exception?","I failed one quiz, so I'm just bad at this subject overall."
+pair,,overgeneralization,Two dates is a small sample — what's different about the ones that went better before?,"My last two dates went badly, so dating never works out for me."
+pair,,overgeneralization,"Was today typical, or could something unusual have caused the delay?","I got stuck in traffic once on this route, so this route is always bad."
+pair,,contradiction,"Could 'busy' have meant something more specific than free time, like family or rest?","She said she was busy this weekend, but then I saw she'd have plenty of free time — she's lying to avoid me."
+pair,,contradiction,What do you think is behind checking so often if it really doesn't matter to you?,"I said I don't care about the promotion, but I keep checking if it's been announced."
+pair,,contradiction,Do their actions seem to be telling a different story than what they said?,"My roommate said the apartment is fine, but they've been cleaning nonstop for two days."
+pair,,contradiction,Could asking to see your phone come from a moment of insecurity rather than distrust of you specifically?,"He said he trusts me completely, but he asked to see my phone again."
+pair,,logical_leap,Does one late package really tell you about the whole company's reliability?,"My package arrived a day late, so the entire delivery company must be incompetent."
+pair,,logical_leap,Is one mispronunciation enough to call the whole presentation a disaster?,"I mispronounced one word in the presentation, so the whole talk was a disaster."
+pair,,logical_leap,"Could there be a smaller explanation, like battery health or an app draining it, before replacing the whole phone?","My phone battery died once during a call, so I need to replace the whole phone."
+pair,,logical_leap,Does one mixed-up order really prove the restaurant doesn't care about customers?,"The waiter brought my order slightly wrong, so this restaurant clearly doesn't care about customers."
+pair,,missing_context,"Relationships usually involve both people — what part, if any, might be on their side too?","We got into one argument, so it's entirely my fault the relationship is struggling."
+pair,,missing_context,"Were there any factors on your end, like unclear planning, that could have played a role too?","The project failed, and it's completely on my teammate for not finishing their part on time."
+pair,,missing_context,"Is it possible both sides contribute to not feeling heard, not just one?","My parents and I don't get along, and it's entirely because they never listen to me."

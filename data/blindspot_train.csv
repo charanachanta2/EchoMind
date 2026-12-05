@@ -1,0 +1,615 @@
+text,logical_leap,unsupported_claim,missing_context,contradiction,overgeneralization,ignored_risk,emotional_reasoning,all_or_nothing,source,domain
+"She didn't reply to my text, so she must be mad at me.",0,1,0,0,0,0,0,0,team_charan_seed,context:Waiting for a friend's reply
+"My manager frowned in the meeting, so he definitely hates my proposal.",0,1,0,0,0,0,0,0,team_charan_seed,context:After a work presentation
+"The interviewer looked at their watch, so I obviously bombed the interview.",0,1,0,0,0,0,0,0,team_charan_seed,context:Post job interview
+"He didn't say good morning today, so our friendship is over.",0,1,0,0,0,0,0,0,team_charan_seed,context:Daily routine at work
+"My friend cancelled plans once, so she's an unreliable person.",0,1,0,0,0,0,0,0,team_charan_seed,context:Social plans
+"I failed one quiz, so I'm just bad at this entire subject.",0,0,0,0,1,0,0,0,team_charan_seed,context:After a school quiz
+"One coworker was rude, so everyone at this company is toxic.",0,0,0,0,1,0,0,0,team_charan_seed,context:First week at a new job
+"I got rejected from one grad school, so no school will ever accept me.",0,0,0,0,1,0,0,0,team_charan_seed,context:Grad school applications
+"My code broke once during a demo, so I'm a terrible engineer.",0,0,0,0,1,0,0,0,team_charan_seed,context:After a live demo
+"I was late once this month, so I'm always unreliable.",0,0,0,0,1,0,0,0,team_charan_seed,context:Workplace attendance
+"I said I have no time this week, but I also said I'm bored every evening.",0,0,0,1,0,0,0,0,team_charan_seed,context:Talking about free time
+"I said the project is basically finished, but I also said three major features are missing.",0,0,0,1,0,0,0,0,team_charan_seed,context:Project status update
+"I said I don't care what they think, but I've mentioned checking their reaction three times.",0,0,0,1,0,0,0,0,team_charan_seed,context:Talking about a coworker's opi
+"I said I trust him completely, but I also said I checked his messages.",0,0,0,1,0,0,0,0,team_charan_seed,context:Talking about a relationship
+"I said the diet is working great, but I also said I've gained weight this month.",0,0,0,1,0,0,0,0,team_charan_seed,context:Talking about a diet plan
+"My presentation had one typo, so the whole team must think I'm careless in everything I do.",1,0,0,0,0,0,0,0,team_charan_seed,context:After a work presentation
+"I forgot one birthday, so I must be a bad friend overall.",1,0,0,0,0,0,0,0,team_charan_seed,context:Friendship reflection
+"The train was late today, so my whole week is going to be a disaster.",1,0,0,0,0,0,0,0,team_charan_seed,context:Morning commute
+"I got one critical comment on my design, so my career in design is basically over.",1,0,0,0,0,0,0,0,team_charan_seed,context:After a design review
+"My partner forgot to text back for two hours, so the relationship must be falling apart.",1,0,0,0,0,0,0,0,team_charan_seed,context:Waiting for a partner's reply
+The move was entirely my roommate's fault; I did nothing wrong in the argument.,0,0,1,0,0,0,0,0,team_charan_seed,context:After a roommate argument
+My professor is completely unfair; my low grade has nothing to do with my own preparation.,0,0,1,0,0,0,0,0,team_charan_seed,context:After a bad grade
+This breakup is 100% their fault; I don't think I contributed to any of it.,0,0,1,0,0,0,0,0,team_charan_seed,context:After a breakup
+The whole team failed the deadline because of one teammate; the rest of us did everything right.,0,0,1,0,0,0,0,0,team_charan_seed,context:Missed project deadline
+My parents are the only reason my plans keep falling apart; I have no part in it.,0,0,1,0,0,0,0,0,team_charan_seed,context:Talking about personal goals
+I have three deadlines this week and I'm not sure how I'll manage all of them.,0,0,0,0,0,0,0,0,team_charan_seed,context:Talking about workload
+"I checked the schedule twice, and the meeting is confirmed for 3pm.",0,0,0,0,0,0,0,0,team_charan_seed,context:Confirming a meeting time
+"I didn't get the job, and after reviewing the feedback, I can see a few specific gaps to work on.",0,0,0,0,0,0,0,0,team_charan_seed,context:After a job rejection
+"My friend cancelled because she had a family emergency, so I understand why she couldn't make it.",0,0,0,0,0,0,0,0,team_charan_seed,context:Social plans
+"I got one critical comment on my design, and I think it's a fair point I should address.",0,0,0,0,0,0,0,0,team_charan_seed,context:After a design review
+"I was late once this month because of a family issue, and I let my manager know in advance.",0,0,0,0,0,0,0,0,team_charan_seed,context:Workplace attendance
+"He didn't say good morning today, so he's definitely angry with me.",0,1,0,0,0,0,0,0,team_charan_seed,context:Arriving at the office
+"My friend cancelled our plans once, so she must not value our friendship.",0,1,0,0,0,0,0,0,team_charan_seed,context:After a rescheduled dinner
+"The teacher didn't call on me, so she thinks my answers aren't good enough.",0,1,0,0,0,0,0,0,team_charan_seed,context:During a class discussion
+"My partner seemed quiet at dinner, so they must be losing interest in me.",0,1,0,0,0,0,0,0,team_charan_seed,context:After a quiet dinner together
+"One friend forgot my birthday, so nobody in my life actually cares about me.",0,0,0,0,1,0,0,0,team_charan_seed,context:Day after a birthday
+"I failed one quiz, so I'm just bad at this subject overall.",0,0,0,0,1,0,0,0,team_charan_seed,context:After getting a quiz back
+"My last two dates went badly, so dating never works out for me.",0,0,0,0,1,0,0,0,team_charan_seed,context:After a second bad date
+"I got stuck in traffic once on this route, so this route is always bad.",0,0,0,0,1,0,0,0,team_charan_seed,context:Commuting to work
+"She said she was busy this weekend, but then I saw she'd have plenty of free time — she's lying to avoid me.",0,0,0,1,0,0,0,0,team_charan_seed,context:Checking social plans
+"I said I don't care about the promotion, but I keep checking if it's been announced.",0,0,0,1,0,0,0,0,team_charan_seed,context:Waiting on a work decision
+"My roommate said the apartment is fine, but they've been cleaning nonstop for two days.",0,0,0,1,0,0,0,0,team_charan_seed,context:Living with a roommate
+"He said he trusts me completely, but he asked to see my phone again.",0,0,0,1,0,0,0,0,team_charan_seed,context:In a relationship conversation
+"My package arrived a day late, so the entire delivery company must be incompetent.",1,0,0,0,0,0,0,0,team_charan_seed,context:Waiting for a delivery
+"I mispronounced one word in the presentation, so the whole talk was a disaster.",1,0,0,0,0,0,0,0,team_charan_seed,context:After giving a presentation
+"My phone battery died once during a call, so I need to replace the whole phone.",1,0,0,0,0,0,0,0,team_charan_seed,context:Phone had low battery
+"The waiter brought my order slightly wrong, so this restaurant clearly doesn't care about customers.",1,0,0,0,0,0,0,0,team_charan_seed,context:Ordering at a restaurant
+"We got into one argument, so it's entirely my fault the relationship is struggling.",0,0,1,0,0,0,0,0,team_charan_seed,context:After an argument with a partn
+"The project failed, and it's completely on my teammate for not finishing their part on time.",0,0,1,0,0,0,0,0,team_charan_seed,context:After a missed project deadlin
+"My parents and I don't get along, and it's entirely because they never listen to me.",0,0,1,0,0,0,0,0,team_charan_seed,context:Reflecting on family conflict
+I got a good grade on the assignment because I studied hard this week.,0,0,0,0,0,0,0,0,team_charan_seed,context:After receiving a grade
+I'm nervous about the interview tomorrow because I haven't interviewed in a while.,0,0,0,0,0,0,0,0,team_charan_seed,context:Night before a job interview
+I think the meeting ran long because we had more agenda items than usual.,0,0,0,0,0,0,0,0,team_charan_seed,context:After a long meeting
+"Before I buy a brand new car, I want to check the numbers and talk to my dad.",0,0,0,0,0,0,0,0,team_blindspot_reasoning,car
+okay so quick question i'm pretty sure the new car will work out i just have a feeling about it,0,1,0,0,0,0,0,0,team_blindspot_reasoning,car
+it's either move to a new city next month or doing nothing at all those are my only two choices nothing ever works out for me,0,0,0,0,1,1,0,0,team_blindspot_reasoning,move
+"So I'm calling because I need to talk something through. I mean, i don't know the details of the terms, I'll just figure it out as I go. I'm not worried about losing most of my savings, I'm going to put all my savings into crypto.",0,0,1,0,0,1,0,0,team_blindspot_reasoning,crypto
+"My wife never listens to me, not once, about anything. People say freelancing is basically a guaranteed win.",0,1,0,0,1,0,0,0,team_blindspot_reasoning,job
+I always double-check the numbers before I decide anything.,0,0,0,0,0,0,0,0,team_blindspot_reasoning,manager
+"Okay so, quick question. I didn't read the fine print, but the move sounds good. I want to be fully independent, but I won't decide anything without my mom's approval.",0,0,1,1,0,0,0,0,team_blindspot_reasoning,move
+hey got a minute um i had one good day with the new car so i'm clearly ready to buy a brand new car all people who buy brand new cars are the same you can't trust any of them,1,0,0,0,1,0,0,0,team_blindspot_reasoning,car
+"So I'm calling because I need to talk something through. I said I wanted stability, yet I'm about to quit my job and freelance full time. I'm planning to quit my job and freelance full time soon, no idea what the timeline looks like.",0,0,1,1,0,0,0,0,team_blindspot_reasoning,job
+"Before I take a large loan for a house, I want to check the numbers and talk to my spouse.",0,0,0,0,0,0,0,0,team_blindspot_reasoning,mortgage
+"Okay so, quick question. My business partner doesn't know yet, and I haven't thought about how this affects them. My friend did something similar and it worked out for him, so it will definitely work for me. I'm in no hurry, but I need to open a restaurant by Friday.",1,0,1,1,0,0,0,0,team_blindspot_reasoning,restaurant
+Everyone I know thinks the new car is a mistake.,0,0,0,0,1,0,0,0,team_blindspot_reasoning,car
+"Okay so, quick question. Banks always cheat people, they're all the same. I heard from someone that freelancing is totally safe.",0,1,0,0,1,0,0,0,team_blindspot_reasoning,job
+"Trust me, I'm certain I should drop out of college, I don't need any numbers for that. Since my parents liked the idea, that proves I should drop out of college. Nothing ever works out for me.",1,1,0,0,1,0,0,0,team_blindspot_reasoning,dropout
+"Um, so I've been thinking about freelancing. I need to cut my spending this year, but I'm going to quit my job and freelance full time anyway.",0,0,0,1,0,0,0,0,team_blindspot_reasoning,job
+"So I'm calling because I need to talk something through. My friend did something similar and it worked out for him, so it will definitely work for me.",1,0,0,0,0,0,0,0,team_blindspot_reasoning,dropout
+"I enjoyed one design class, which means I should switch my major to design. I can't afford any risk, so I'm going to switch my major to design with everything I have.",1,0,0,1,0,0,0,0,team_blindspot_reasoning,major
+"Hi, so I've got a decision to make. My mom doesn't know yet, and I haven't thought about how this affects them. I want to be fully independent, but I won't decide anything without my mom's approval.",0,0,1,1,0,0,0,0,team_blindspot_reasoning,move
+"um, people say the move is basically a guaranteed win.",0,1,0,0,0,0,0,0,team_blindspot_reasoning,move
+"Okay so, quick question. My dad doesn't know yet, and I haven't thought about how this affects them.",0,0,1,0,0,0,0,0,team_blindspot_reasoning,car
+"Hi, so I've got a decision to make. I told my coworker I would never confront my manager in front of everyone, and now I'm planning to do it.",0,0,0,1,0,0,0,0,team_blindspot_reasoning,manager
+i'll just open a restaurant what could go wrong,0,0,0,0,0,1,0,0,team_blindspot_reasoning,restaurant
+"um, okay so, quick question. It's obvious that the restaurant is going to be great. I had one good day with the restaurant, so I'm clearly ready to open a restaurant.",1,1,0,0,0,0,0,0,team_blindspot_reasoning,restaurant
+my friend did something similar and it worked but that's only one case so i'm not assuming it'll work for me,0,0,0,0,0,0,0,0,team_blindspot_reasoning,major
+"Hi, so I've got a decision to make. I need to cut my spending this year, but I'm going to take a large loan for a house anyway.",0,0,0,1,0,0,0,0,team_blindspot_reasoning,mortgage
+"I mean, um, so I've been thinking about the house. I won't think about not being able to repay the loan, it'll sort itself out.",0,0,0,0,0,1,0,0,team_blindspot_reasoning,mortgage
+"um, freelancing on weekends first is a waste of time, I'm doing it the big way right now. Freelancing is going to pay off, that's just how it is.",0,1,0,0,0,1,0,0,team_blindspot_reasoning,job
+"you know, nothing ever works out for me.",0,0,0,0,1,0,0,0,team_blindspot_reasoning,move
+"I'm planning to confront my manager in front of everyone soon, no idea what the timeline looks like.",0,0,1,0,0,0,0,0,team_blindspot_reasoning,manager
+hey got a minute i said i wanted stability yet i'm about to put all my savings into crypto i didn't read the fine print but crypto sounds good,0,0,1,1,0,0,0,0,team_blindspot_reasoning,crypto
+"It went well once, so it's going to go well every time.",1,0,0,0,0,0,0,0,team_blindspot_reasoning,move
+Every time I try something new it goes wrong.,0,0,0,0,1,0,0,0,team_blindspot_reasoning,crypto
+hi so i've got a decision to make people who quit to freelance never succeed i don't know the details of the terms i'll just figure it out as i go,0,0,1,0,1,0,0,0,team_blindspot_reasoning,job
+hi so i've got a decision to make like i'm not worried about not having a degree later i'm going to drop out of college i haven't looked at the numbers at all i just want to drop out of college,0,0,1,0,0,1,0,0,team_blindspot_reasoning,dropout
+i mean a mid-range model is a waste of time i'm doing it the big way right now my roommate doesn't know yet and i haven't thought about how this affects them,0,0,1,0,0,1,0,0,team_blindspot_reasoning,laptop
+"Um, so I've been thinking about the laptop. I'm bored right now, so buy the most expensive laptop must be what I'm meant to do.",1,0,0,0,0,0,0,0,team_blindspot_reasoning,laptop
+"It's either quit my job and freelance full time or doing nothing at all, those are my only two choices. Trust me, I'm certain I should quit my job and freelance full time, I don't need any numbers for that. It went well once, so it's going to go well every time.",1,1,0,0,0,1,0,0,team_blindspot_reasoning,job
+hi so i've got a decision to make can you help me think through whether to quit my job and freelance full time before i quit my job and freelance full time i want to check the numbers and talk to my wife,0,0,0,0,0,0,0,0,team_blindspot_reasoning,job
+"you know, okay so, quick question. I'm totally calm about the house, I just can't sleep because of it.",0,0,0,1,0,0,0,0,team_blindspot_reasoning,mortgage
+i said i wanted stability yet i'm about to buy a brand new car i didn't read the fine print but the new car sounds good i'll just buy a brand new car what could go wrong,0,0,1,1,0,1,0,0,team_blindspot_reasoning,car
+like hey got a minute damaging my reputation at work won't matter i'm doing this no matter what,0,0,0,0,0,1,0,0,team_blindspot_reasoning,manager
+"Um, so I've been thinking about the restaurant. My friends loved my cooking at the party. That's encouraging, but it's a small sample, so I'm going to keep testing.",0,0,0,0,0,0,0,0,team_blindspot_reasoning,restaurant
+um so i've been thinking about the new car i haven't looked at the numbers at all i just want to buy a brand new car my dad never listens to me not once about anything,0,0,1,0,1,0,0,0,team_blindspot_reasoning,car
+"Okay so, quick question. My business partner never listens to me, not once, about anything. Since my business partner liked the idea, that proves I should open a restaurant.",1,0,0,0,1,0,0,0,team_blindspot_reasoning,restaurant
+"I trust my roommate, but I don't believe anything they say about the laptop.",0,0,0,1,0,0,0,0,team_blindspot_reasoning,laptop
+uh people who go all in on crypto never succeed i didn't read the fine print but crypto sounds good,0,0,1,0,1,0,0,0,team_blindspot_reasoning,crypto
+"Hi, so I've got a decision to make. My mom never listens to me, not once, about anything. I told my mom I would never move to a new city next month, and now I'm planning to do it. It's obvious that the move is going to be great.",0,1,0,1,1,0,0,0,team_blindspot_reasoning,move
+"you know, i'll just buy a brand new car, what could go wrong? The dealer offered me a nice discount, so that tells me the new car is guaranteed to work.",1,0,0,0,0,1,0,0,team_blindspot_reasoning,car
+"I told my advisor I would never switch my major to design, and now I'm planning to do it.",0,0,0,1,0,0,0,0,team_blindspot_reasoning,major
+"Since my spouse liked the idea, that proves I should take a large loan for a house.",1,0,0,0,0,0,0,0,team_blindspot_reasoning,mortgage
+"Um, so I've been thinking about dropping out. Why consider anything else? I'm just going to drop out of college.",0,0,0,0,0,1,0,0,team_blindspot_reasoning,dropout
+"Um, so I've been thinking about crypto. Before I put all my savings into crypto, I want to check the numbers and talk to my brother. I'm thinking about whether to put all my savings into crypto. The coin went up twenty percent this week, but I know losing most of my savings would be a real concern, so I'm going to compare it with a diversified index fund first.",0,0,0,0,0,0,0,0,team_blindspot_reasoning,crypto
+"Um, so I've been thinking about the move. you know, i need to cut my spending this year, but I'm going to move to a new city next month anyway. My mom never listens to me, not once, about anything.",0,0,0,1,1,0,0,0,team_blindspot_reasoning,move
+"So I'm calling because I need to talk something through. I had one good day with design, so I'm clearly ready to switch my major to design. I can't afford any risk, so I'm going to switch my major to design with everything I have.",1,0,0,1,0,0,0,0,team_blindspot_reasoning,major
+so i'm calling because i need to talk something through uh i'm bored right now so open a restaurant must be what i'm meant to do i need to cut my spending this year but i'm going to open a restaurant anyway,1,0,0,1,0,0,0,0,team_blindspot_reasoning,restaurant
+"So I'm calling because I need to talk something through. like, i'm totally calm about the restaurant, I just can't sleep because of it.",0,0,0,1,0,0,0,0,team_blindspot_reasoning,restaurant
+"Hi, so I've got a decision to make. The bank pre-approved me. That's encouraging, but it's a small sample, so I'm going to keep testing.",0,0,0,0,0,0,0,0,team_blindspot_reasoning,mortgage
+"Trust me, I'm certain I should quit my job and freelance full time, I don't need any numbers for that. I had one good day with freelancing, so I'm clearly ready to quit my job and freelance full time. like, i won't think about having no steady income for months, it'll sort itself out.",1,1,0,0,0,1,0,0,team_blindspot_reasoning,job
+"I heard from someone that crypto is totally safe. A diversified index fund is a waste of time, I'm doing it the big way right now.",0,1,0,0,0,1,0,0,team_blindspot_reasoning,crypto
+"Okay so, quick question. I mean, i'm not worried about high rent and thin margins, I'm going to open a restaurant.",0,0,0,0,0,1,0,0,team_blindspot_reasoning,restaurant
+"I failed one quiz, which means I'm going to fail the exam.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"My friend tried my presentation once and it worked, so it will definitely work for me.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so My professor didn't reply to my message, so they must be angry with me.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"My roommate didn't reply to my message, so they must be angry with me.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I got one bad review on this course, that proves I'm not good at this.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I got one bad review on the new job, that proves I'm not good at this.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, My friend didn't reply to my message, so he must be angry with me.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I failed one quiz, which means I'm going to fail the trip.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so My sister didn't reply to my message, so he must be angry with me.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, They were quiet in the meeting, that means they hated my startup idea.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so They were quiet in the meeting, that means they hated the apartment.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so They were quiet in the meeting, that means they hated this course.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I failed one quiz, which means I'm going to fail the group project.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, My friend tried my diet plan once and it worked, so it will definitely work for me.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, My manager looked away while I spoke, therefore they doesn't respect my ideas.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: My friend tried the apartment once and it worked, so it will definitely work for me.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"I got one bad review on the group project, that proves I'm not good at this.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, My friend looked away while I spoke, therefore they doesn't respect my ideas.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so It rained on the day I started my startup idea, so it was clearly a bad idea.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"It rained on the day I started the exam, so it was clearly a bad idea.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"They were quiet in the meeting, that means they hated my diet plan.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so My friend tried the group project once and it worked, so it will definitely work for me.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"It rained on the day I started the interview, so it was clearly a bad idea.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"They were quiet in the meeting, that means they hated the interview.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so They were quiet in the meeting, that means they hated the new phone.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: It rained on the day I started joining the gym, so it was clearly a bad idea.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"It rained on the day I started my diet plan, so it was clearly a bad idea.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"It rained on the day I started the new job, so it was clearly a bad idea.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"They were quiet in the meeting, that means they hated the apartment.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, It rained on the day I started this course, so it was clearly a bad idea.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, I got one bad review on the trip, that proves I'm not good at this.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I got one bad review on the trip, that proves I'm not good at this.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"They were quiet in the meeting, that means they hated joining the gym.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"My manager didn't reply to my message, so they must be angry with me.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I failed one quiz, which means I'm going to fail the new job.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"My friend looked away while I spoke, therefore they doesn't respect my ideas.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, I got one bad review on my diet plan, that proves I'm not good at this.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"I failed one quiz, which means I'm going to fail the interview.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so They were quiet in the meeting, that means they hated moving cities.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, My friend tried my thesis once and it worked, so it will definitely work for me.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I got one bad review on the exam, that proves I'm not good at this.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, My teammate didn't reply to my message, so she must be angry with me.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"I failed one quiz, which means I'm going to fail this course.",1,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm sure my diet plan will work out, I just know it.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"I'm sure the investment will work out, I just know it.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Trust me, the investment is guaranteed to succeed.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Well, Everyone knows the investment is a waste of time.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: Trust me, my diet plan is guaranteed to succeed.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, I'm sure this course will work out, I just know it.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, Obviously my sister is wrong about the group project, no doubt about it.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"I'm sure the interview will work out, I just know it.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Obviously my teammate is wrong about the new phone, no doubt about it.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I'm sure the apartment will work out, I just know it.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"I have a feeling my presentation will be perfect, no need to check the details.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"I have a feeling the new phone will be perfect, no need to check the details.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Well, Trust me, my presentation is guaranteed to succeed.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"It's a fact that the apartment never fails, for sure.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Well, My diet plan is definitely the best option, I don't need to look at anything else.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Okay so It's a fact that my thesis never fails, for sure.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Well, Everyone knows the new phone is a waste of time.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Well, Everyone knows the apartment is a waste of time.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"I have a feeling the new job will be perfect, no need to check the details.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, Trust me, the apartment is guaranteed to succeed.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Obviously my teammate is wrong about my thesis, no doubt about it.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"I'm sure the apartment will work out, I just know it.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, Everyone knows my diet plan is a waste of time.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Okay so The new phone is definitely the best option, I don't need to look at anything else.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: Trust me, my thesis is guaranteed to succeed.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Well, I have a feeling this course will be perfect, no need to check the details.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Well, Everyone knows the group project is a waste of time.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Well, I have a feeling my diet plan will be perfect, no need to check the details.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, Obviously my teammate is wrong about the exam, no doubt about it.",0,1,0,0,0,0,0,0,synthetic_aug,general
+I keep thinking: Everyone knows my startup idea is a waste of time.,0,1,0,0,0,0,0,0,synthetic_aug,general
+"Joining the gym is definitely the best option, I don't need to look at anything else.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"The new phone is definitely the best option, I don't need to look at anything else.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: Trust me, my startup idea is guaranteed to succeed.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"I'm sure the new job will work out, I just know it.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I'm sure my presentation will work out, I just know it.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, It's a fact that the apartment never fails, for sure.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Trust me, the apartment is guaranteed to succeed.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"It's a fact that the investment never fails, for sure.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Okay so Obviously my manager is wrong about the new phone, no doubt about it.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: Trust me, joining the gym is guaranteed to succeed.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Okay so It's a fact that joining the gym never fails, for sure.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Well, My startup idea is definitely the best option, I don't need to look at anything else.",0,1,0,0,0,0,0,0,synthetic_aug,general
+"Okay so The new job is definitely the best option, I don't need to look at anything else.",0,1,0,0,0,0,0,0,synthetic_aug,general
+Everyone knows the group project is a waste of time.,0,1,0,0,0,0,0,0,synthetic_aug,general
+I have no idea how long the new job takes but I'll sign up.,0,0,1,0,0,0,0,0,synthetic_aug,general
+Okay so I have no idea how long my presentation takes but I'll sign up.,0,0,1,0,0,0,0,0,synthetic_aug,general
+Okay so I haven't checked the cost of the apartment but I'm going to commit anyway.,0,0,1,0,0,0,0,0,synthetic_aug,general
+I haven't talked to my professor about this course yet and I'm making the call.,0,0,1,0,0,0,0,0,synthetic_aug,general
+Okay so I haven't checked the cost of my thesis but I'm going to commit anyway.,0,0,1,0,0,0,0,0,synthetic_aug,general
+I have no idea how long my presentation takes but I'll sign up.,0,0,1,0,0,0,0,0,synthetic_aug,general
+"I didn't read the details about the trip, it should be fine.",0,0,1,0,0,0,0,0,synthetic_aug,general
+Okay so I haven't talked to my professor about the group project yet and I'm making the call.,0,0,1,0,0,0,0,0,synthetic_aug,general
+I keep thinking: I have no idea how long joining the gym takes but I'll sign up.,0,0,1,0,0,0,0,0,synthetic_aug,general
+I haven't talked to my manager about the group project yet and I'm making the call.,0,0,1,0,0,0,0,0,synthetic_aug,general
+Without knowing the deadline for the group project I'm going to pick one option now.,0,0,1,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I don't know what my friend actually wants, but I'll decide about the exam today.",0,0,1,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I never asked anyone about my thesis, I'll just go ahead.",0,0,1,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I didn't read the details about moving cities, it should be fine.",0,0,1,0,0,0,0,0,synthetic_aug,general
+"I don't know what my manager actually wants, but I'll decide about the group project today.",0,0,1,0,0,0,0,0,synthetic_aug,general
+Without knowing the deadline for joining the gym I'm going to pick one option now.,0,0,1,0,0,0,0,0,synthetic_aug,general
+I keep thinking: I haven't talked to my manager about the apartment yet and I'm making the call.,0,0,1,0,0,0,0,0,synthetic_aug,general
+"Honestly, I have no idea how long the exam takes but I'll sign up.",0,0,1,0,0,0,0,0,synthetic_aug,general
+"I never asked anyone about my diet plan, I'll just go ahead.",0,0,1,0,0,0,0,0,synthetic_aug,general
+I haven't checked the cost of my diet plan but I'm going to commit anyway.,0,0,1,0,0,0,0,0,synthetic_aug,general
+"Honestly, I didn't read the details about the new job, it should be fine.",0,0,1,0,0,0,0,0,synthetic_aug,general
+Okay so I have no idea how long the trip takes but I'll sign up.,0,0,1,0,0,0,0,0,synthetic_aug,general
+I haven't talked to my friend about the apartment yet and I'm making the call.,0,0,1,0,0,0,0,0,synthetic_aug,general
+"I never asked anyone about the new job, I'll just go ahead.",0,0,1,0,0,0,0,0,synthetic_aug,general
+I haven't talked to my mentor about my startup idea yet and I'm making the call.,0,0,1,0,0,0,0,0,synthetic_aug,general
+"Well, I didn't read the details about the new phone, it should be fine.",0,0,1,0,0,0,0,0,synthetic_aug,general
+I have no idea how long joining the gym takes but I'll sign up.,0,0,1,0,0,0,0,0,synthetic_aug,general
+"Honestly, I didn't read the details about my diet plan, it should be fine.",0,0,1,0,0,0,0,0,synthetic_aug,general
+I haven't talked to my manager about the interview yet and I'm making the call.,0,0,1,0,0,0,0,0,synthetic_aug,general
+"Well, I never asked anyone about this course, I'll just go ahead.",0,0,1,0,0,0,0,0,synthetic_aug,general
+"I never asked anyone about the new phone, I'll just go ahead.",0,0,1,0,0,0,0,0,synthetic_aug,general
+"I never asked anyone about my presentation, I'll just go ahead.",0,0,1,0,0,0,0,0,synthetic_aug,general
+"Okay so I don't know what my professor actually wants, but I'll decide about the new job today.",0,0,1,0,0,0,0,0,synthetic_aug,general
+I haven't checked the cost of my startup idea but I'm going to commit anyway.,0,0,1,0,0,0,0,0,synthetic_aug,general
+"I don't know what my sister actually wants, but I'll decide about joining the gym today.",0,0,1,0,0,0,0,0,synthetic_aug,general
+I have no idea how long my thesis takes but I'll sign up.,0,0,1,0,0,0,0,0,synthetic_aug,general
+"Honestly, I have no idea how long moving cities takes but I'll sign up.",0,0,1,0,0,0,0,0,synthetic_aug,general
+I haven't talked to my sister about the new job yet and I'm making the call.,0,0,1,0,0,0,0,0,synthetic_aug,general
+I haven't checked the cost of the interview but I'm going to commit anyway.,0,0,1,0,0,0,0,0,synthetic_aug,general
+I have no idea how long the group project takes but I'll sign up.,0,0,1,0,0,0,0,0,synthetic_aug,general
+"I didn't read the details about the new phone, it should be fine.",0,0,1,0,0,0,0,0,synthetic_aug,general
+I keep thinking: Without knowing the deadline for my presentation I'm going to pick one option now.,0,0,1,0,0,0,0,0,synthetic_aug,general
+"Okay so I never asked anyone about the interview, I'll just go ahead.",0,0,1,0,0,0,0,0,synthetic_aug,general
+"I don't know what my teammate actually wants, but I'll decide about the new phone today.",0,0,1,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I want to sleep early, however I'll keep working on the exam till 3 am.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"Well, I want to sleep early, however I'll keep working on the new job till 3 am.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I keep thinking: I say I trust my manager, but I check everything they does on the exam.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I want to be healthy, but I'm skipping meals again because of the new phone.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I keep thinking: I say I trust my manager, but I check everything he does on the investment.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I need to save money, but I'm buying the expensive option for the group project anyway.",0,0,0,1,0,0,0,0,synthetic_aug,general
+I want a calm life but I keep taking on the new job and more projects.,0,0,0,1,0,0,0,0,synthetic_aug,general
+"Even though I said I'm exhausted, I'm signing up for my diet plan too.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I want to sleep early, however I'll keep working on my diet plan till 3 am.",0,0,0,1,0,0,0,0,synthetic_aug,general
+I want a calm life but I keep taking on this course and more projects.,0,0,0,1,0,0,0,0,synthetic_aug,general
+"Okay so I want to be healthy, but I'm skipping meals again because of the apartment.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"Well, I need to save money, but I'm buying the expensive option for this course anyway.",0,0,0,1,0,0,0,0,synthetic_aug,general
+I want a calm life but I keep taking on the investment and more projects.,0,0,0,1,0,0,0,0,synthetic_aug,general
+"I say I trust my teammate, but I check everything they does on the trip.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"Even though I said I'm exhausted, I'm signing up for my presentation too.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I keep thinking: I want to be healthy, but I'm skipping meals again because of my thesis.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"Well, I say I trust my roommate, but I check everything they does on the interview.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I want to be healthy, but I'm skipping meals again because of the investment.",0,0,0,1,0,0,0,0,synthetic_aug,general
+I'm not worried about the new phone but I can't stop thinking about it all night.,0,0,0,1,0,0,0,0,synthetic_aug,general
+I keep thinking: I want a calm life but I keep taking on the interview and more projects.,0,0,0,1,0,0,0,0,synthetic_aug,general
+"Even though I said I'm exhausted, I'm signing up for my thesis too.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"Well, I'm not worried about my thesis but I can't stop thinking about it all night.",0,0,0,1,0,0,0,0,synthetic_aug,general
+Okay so I'm not worried about joining the gym but I can't stop thinking about it all night.,0,0,0,1,0,0,0,0,synthetic_aug,general
+"I keep thinking: I want to be healthy, but I'm skipping meals again because of the apartment.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I want to sleep early, however I'll keep working on moving cities till 3 am.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"Honestly, I'm not worried about the group project but I can't stop thinking about it all night.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I keep thinking: I need to save money, but I'm buying the expensive option for moving cities anyway.",0,0,0,1,0,0,0,0,synthetic_aug,general
+I want a calm life but I keep taking on the trip and more projects.,0,0,0,1,0,0,0,0,synthetic_aug,general
+"Well, I need to save money, but I'm buying the expensive option for the interview anyway.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I want to be healthy, but I'm skipping meals again because of my presentation.",0,0,0,1,0,0,0,0,synthetic_aug,general
+I keep thinking: I want a calm life but I keep taking on the trip and more projects.,0,0,0,1,0,0,0,0,synthetic_aug,general
+"Well, I say I trust my teammate, but I check everything they does on the apartment.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I want to be healthy, but I'm skipping meals again because of moving cities.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"Well, I want a calm life but I keep taking on this course and more projects.",0,0,0,1,0,0,0,0,synthetic_aug,general
+I'm not worried about the new job but I can't stop thinking about it all night.,0,0,0,1,0,0,0,0,synthetic_aug,general
+"I keep thinking: I want to sleep early, however I'll keep working on this course till 3 am.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I say I trust my teammate, but I check everything he does on moving cities.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"Even though I said I'm exhausted, I'm signing up for the investment too.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"Honestly, I need to save money, but I'm buying the expensive option for the group project anyway.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I want to be healthy, but I'm skipping meals again because of the apartment.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"Honestly, I want a calm life but I keep taking on my thesis and more projects.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"I say I trust my roommate, but I check everything they does on this course.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"Honestly, I say I trust my manager, but I check everything they does on the exam.",0,0,0,1,0,0,0,0,synthetic_aug,general
+"Nothing ever goes right with this course, every time it's the same.",0,0,0,0,1,0,0,0,synthetic_aug,general
+Okay so Everyone at work is against me on my diet plan.,0,0,0,0,1,0,0,0,synthetic_aug,general
+"Well, No one in my class cares about my presentation.",0,0,0,0,1,0,0,0,synthetic_aug,general
+I keep thinking: Everyone at work is against me on the apartment.,0,0,0,0,1,0,0,0,synthetic_aug,general
+"Honestly, I always mess up my startup idea.",0,0,0,0,1,0,0,0,synthetic_aug,general
+I keep thinking: It never works out when I try the exam.,0,0,0,0,1,0,0,0,synthetic_aug,general
+It never works out when I try my diet plan.,0,0,0,0,1,0,0,0,synthetic_aug,general
+I never get anything right on my diet plan.,0,0,0,0,1,0,0,0,synthetic_aug,general
+"Well, Everyone at work is against me on the new phone.",0,0,0,0,1,0,0,0,synthetic_aug,general
+No one in my class cares about the new job.,0,0,0,0,1,0,0,0,synthetic_aug,general
+Everyone at work is against me on this course.,0,0,0,0,1,0,0,0,synthetic_aug,general
+"Well, Nothing ever goes right with this course, every time it's the same.",0,0,0,0,1,0,0,0,synthetic_aug,general
+I always mess up the new phone.,0,0,0,0,1,0,0,0,synthetic_aug,general
+I keep thinking: Nobody ever listens to me when I talk about the apartment.,0,0,0,0,1,0,0,0,synthetic_aug,general
+Okay so Everyone at work is against me on the apartment.,0,0,0,0,1,0,0,0,synthetic_aug,general
+"Well, It never works out when I try joining the gym.",0,0,0,0,1,0,0,0,synthetic_aug,general
+"Honestly, Nothing ever goes right with my presentation, every time it's the same.",0,0,0,0,1,0,0,0,synthetic_aug,general
+I always mess up joining the gym.,0,0,0,0,1,0,0,0,synthetic_aug,general
+"Honestly, Nothing ever goes right with my thesis, every time it's the same.",0,0,0,0,1,0,0,0,synthetic_aug,general
+"Well, Everyone at work is against me on the group project.",0,0,0,0,1,0,0,0,synthetic_aug,general
+Nobody ever listens to me when I talk about the group project.,0,0,0,0,1,0,0,0,synthetic_aug,general
+Everyone at work is against me on the trip.,0,0,0,0,1,0,0,0,synthetic_aug,general
+I keep thinking: Everyone at work is against me on the exam.,0,0,0,0,1,0,0,0,synthetic_aug,general
+It never works out when I try my presentation.,0,0,0,0,1,0,0,0,synthetic_aug,general
+Nobody ever listens to me when I talk about moving cities.,0,0,0,0,1,0,0,0,synthetic_aug,general
+"Nothing ever goes right with joining the gym, every time it's the same.",0,0,0,0,1,0,0,0,synthetic_aug,general
+Okay so Nobody ever listens to me when I talk about the group project.,0,0,0,0,1,0,0,0,synthetic_aug,general
+"Honestly, Nobody ever listens to me when I talk about my presentation.",0,0,0,0,1,0,0,0,synthetic_aug,general
+Nobody ever listens to me when I talk about my diet plan.,0,0,0,0,1,0,0,0,synthetic_aug,general
+I always mess up the interview.,0,0,0,0,1,0,0,0,synthetic_aug,general
+"Honestly, It never works out when I try the interview.",0,0,0,0,1,0,0,0,synthetic_aug,general
+"Honestly, Everyone at work is against me on my diet plan.",0,0,0,0,1,0,0,0,synthetic_aug,general
+"Honestly, Everyone at work is against me on the investment.",0,0,0,0,1,0,0,0,synthetic_aug,general
+"I keep thinking: Nothing ever goes right with my presentation, every time it's the same.",0,0,0,0,1,0,0,0,synthetic_aug,general
+Everyone at work is against me on joining the gym.,0,0,0,0,1,0,0,0,synthetic_aug,general
+"Honestly, No one in my class cares about the group project.",0,0,0,0,1,0,0,0,synthetic_aug,general
+"Well, I never get anything right on the new phone.",0,0,0,0,1,0,0,0,synthetic_aug,general
+It never works out when I try the interview.,0,0,0,0,1,0,0,0,synthetic_aug,general
+Okay so It never works out when I try the new job.,0,0,0,0,1,0,0,0,synthetic_aug,general
+"Well, Nothing ever goes right with the new phone, every time it's the same.",0,0,0,0,1,0,0,0,synthetic_aug,general
+I never get anything right on this course.,0,0,0,0,1,0,0,0,synthetic_aug,general
+"Nothing ever goes right with moving cities, every time it's the same.",0,0,0,0,1,0,0,0,synthetic_aug,general
+I keep thinking: No one in my class cares about the new phone.,0,0,0,0,1,0,0,0,synthetic_aug,general
+"I'll skip testing my thesis, it'll be fine and I have no fallback.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Well, I won't bother with a backup for the apartment, what could go wrong?",0,0,0,0,0,1,0,0,synthetic_aug,general
+I keep thinking: All my money is going into the trip and I haven't thought about what happens if it fails.,0,0,0,0,0,1,0,0,synthetic_aug,general
+"I'll skip testing moving cities, it'll be fine and I have no fallback.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Well, I'm putting all my savings into this course, there's no plan B and I'm not worried about the risk.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Okay so I'll skip testing the apartment, it'll be fine and I have no fallback.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I'll skip testing the new job, it'll be fine and I have no fallback.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I don't need insurance for the trip, no way that fails.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Well, I won't bother with a backup for the group project, what could go wrong?",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Okay so I won't bother with a backup for the new job, what could go wrong?",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I keep thinking: I'm quitting my job for the new job with nothing else lined up, it won't matter.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Honestly, All my money is going into moving cities and I haven't thought about what happens if it fails.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I won't bother with a backup for moving cities, what could go wrong?",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I don't need insurance for the new job, no way that fails.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I keep thinking: I don't need insurance for my diet plan, no way that fails.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I'm putting all my savings into my thesis, there's no plan B and I'm not worried about the risk.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Well, I'll skip testing this course, it'll be fine and I have no fallback.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I'm quitting my job for my thesis with nothing else lined up, it won't matter.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I don't need insurance for the apartment, no way that fails.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I'll skip testing the group project, it'll be fine and I have no fallback.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I don't need insurance for the exam, no way that fails.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Okay so I won't bother with a backup for joining the gym, what could go wrong?",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I'm putting all my savings into the investment, there's no plan B and I'm not worried about the risk.",0,0,0,0,0,1,0,0,synthetic_aug,general
+All my money is going into the new job and I haven't thought about what happens if it fails.,0,0,0,0,0,1,0,0,synthetic_aug,general
+"Honestly, All my money is going into joining the gym and I haven't thought about what happens if it fails.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I'm putting all my savings into joining the gym, there's no plan B and I'm not worried about the risk.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Honestly, I'm putting all my savings into the trip, there's no plan B and I'm not worried about the risk.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Honestly, I'm quitting my job for my diet plan with nothing else lined up, it won't matter.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I'm putting all my savings into this course, there's no plan B and I'm not worried about the risk.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I don't need insurance for joining the gym, no way that fails.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Well, I won't bother with a backup for the exam, what could go wrong?",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Well, I don't need insurance for this course, no way that fails.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Honestly, I won't bother with a backup for my diet plan, what could go wrong?",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I'm quitting my job for my diet plan with nothing else lined up, it won't matter.",0,0,0,0,0,1,0,0,synthetic_aug,general
+All my money is going into the exam and I haven't thought about what happens if it fails.,0,0,0,0,0,1,0,0,synthetic_aug,general
+"Well, I don't need insurance for the new job, no way that fails.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Honestly, I'm putting all my savings into my thesis, there's no plan B and I'm not worried about the risk.",0,0,0,0,0,1,0,0,synthetic_aug,general
+All my money is going into this course and I haven't thought about what happens if it fails.,0,0,0,0,0,1,0,0,synthetic_aug,general
+All my money is going into the interview and I haven't thought about what happens if it fails.,0,0,0,0,0,1,0,0,synthetic_aug,general
+"I'm quitting my job for the new job with nothing else lined up, it won't matter.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Well, All my money is going into this course and I haven't thought about what happens if it fails.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"I don't need insurance for the interview, no way that fails.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Well, I'm quitting my job for joining the gym with nothing else lined up, it won't matter.",0,0,0,0,0,1,0,0,synthetic_aug,general
+"Because I feel so anxious about my startup idea, it has to be dangerous.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"I feel like I'm stupid, so that's what I am.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"I feel that I'm a burden to everyone, so I probably am.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"It feels as if this course is hopeless, which is why I'm giving up.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Honestly, It feels like my roommate dislikes me, because I feel it in my gut.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"I keep thinking: I feel like the group project is going to fail, so it must be true.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"It feels like my friend dislikes me, because I feel it in my gut.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Honestly, Because I feel so anxious about the interview, it has to be dangerous.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"It feels like my roommate dislikes me, because I feel it in my gut.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"I keep thinking: It feels like my professor dislikes me, because I feel it in my gut.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Well, I feel like my thesis is going to fail, so it must be true.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"It feels like my manager dislikes me, because I feel it in my gut.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"It feels as if the apartment is hopeless, which is why I'm giving up.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Honestly, I feel that I'm a burden to everyone, so I probably am.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Honestly, I feel like this course is going to fail, so it must be true.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Well, It feels like my roommate dislikes me, because I feel it in my gut.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"It feels as if the new phone is hopeless, which is why I'm giving up.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Honestly, It feels as if the trip is hopeless, which is why I'm giving up.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"I feel like moving cities is going to fail, so it must be true.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Okay so I feel that I'm a burden to everyone, so I probably am.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"It feels as if the interview is hopeless, which is why I'm giving up.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Well, I feel like the new phone is going to fail, so it must be true.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"I keep thinking: I feel that I'm a burden to everyone, so I probably am.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"It feels like my mentor dislikes me, because I feel it in my gut.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Okay so Because I feel so anxious about this course, it has to be dangerous.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Well, Because I feel so anxious about moving cities, it has to be dangerous.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"I keep thinking: It feels as if this course is hopeless, which is why I'm giving up.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Honestly, I feel like I'm stupid, so that's what I am.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"I keep thinking: It feels as if joining the gym is hopeless, which is why I'm giving up.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Honestly, I feel like the new phone is going to fail, so it must be true.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"I keep thinking: It feels like my teammate dislikes me, because I feel it in my gut.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"I feel like the exam is going to fail, so it must be true.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Honestly, It feels like my friend dislikes me, because I feel it in my gut.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Okay so It feels like my mentor dislikes me, because I feel it in my gut.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"It feels as if the investment is hopeless, which is why I'm giving up.",0,0,0,0,0,0,1,0,synthetic_aug,general
+"Okay so It feels like my sister dislikes me, because I feel it in my gut.",0,0,0,0,0,0,1,0,synthetic_aug,general
+If my startup idea isn't flawless then it's a total failure.,0,0,0,0,0,0,0,1,synthetic_aug,general
+"Honestly, Nothing matters now that my thesis went badly.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"It's all or nothing with the new phone, either perfect or I quit.",0,0,0,0,0,0,0,1,synthetic_aug,general
+If I don't ace the investment it's a complete failure.,0,0,0,0,0,0,0,1,synthetic_aug,general
+Either the investment works completely or my whole year is wasted.,0,0,0,0,0,0,0,1,synthetic_aug,general
+"I keep thinking: It's all or nothing with the investment, either perfect or I quit.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Well, It's all or nothing with the new phone, either perfect or I quit.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Okay so It's all or nothing with the new job, either perfect or I quit.",0,0,0,0,0,0,0,1,synthetic_aug,general
+Nothing matters now that my diet plan went badly.,0,0,0,0,0,0,0,1,synthetic_aug,general
+Either the new phone works completely or my whole year is wasted.,0,0,0,0,0,0,0,1,synthetic_aug,general
+Okay so Either the new job works completely or my whole year is wasted.,0,0,0,0,0,0,0,1,synthetic_aug,general
+Nothing matters now that the investment went badly.,0,0,0,0,0,0,0,1,synthetic_aug,general
+"Well, Either my thesis works completely or my whole year is wasted.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Honestly, I made one mistake on the investment, I ruined everything.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Honestly, Either my diet plan works completely or my whole year is wasted.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Honestly, It's all or nothing with the new job, either perfect or I quit.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Honestly, Nothing matters now that the apartment went badly.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Well, Nothing matters now that the new phone went badly.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Honestly, If I don't ace this course it's a complete failure.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Honestly, I made one mistake on this course, I ruined everything.",0,0,0,0,0,0,0,1,synthetic_aug,general
+Okay so If moving cities isn't flawless then it's a total failure.,0,0,0,0,0,0,0,1,synthetic_aug,general
+"I keep thinking: It's all or nothing with this course, either perfect or I quit.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Well, Either my presentation works completely or my whole year is wasted.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Well, If joining the gym isn't flawless then it's a total failure.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Well, It's all or nothing with the new job, either perfect or I quit.",0,0,0,0,0,0,0,1,synthetic_aug,general
+Okay so Either the interview works completely or my whole year is wasted.,0,0,0,0,0,0,0,1,synthetic_aug,general
+"It's all or nothing with joining the gym, either perfect or I quit.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Well, It's all or nothing with moving cities, either perfect or I quit.",0,0,0,0,0,0,0,1,synthetic_aug,general
+If I don't ace the new phone it's a complete failure.,0,0,0,0,0,0,0,1,synthetic_aug,general
+"Well, I made one mistake on my startup idea, I ruined everything.",0,0,0,0,0,0,0,1,synthetic_aug,general
+Nothing matters now that my startup idea went badly.,0,0,0,0,0,0,0,1,synthetic_aug,general
+"Honestly, It's all or nothing with the investment, either perfect or I quit.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Okay so It's all or nothing with my diet plan, either perfect or I quit.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"It's all or nothing with the exam, either perfect or I quit.",0,0,0,0,0,0,0,1,synthetic_aug,general
+Either my diet plan works completely or my whole year is wasted.,0,0,0,0,0,0,0,1,synthetic_aug,general
+"Well, I made one mistake on this course, I ruined everything.",0,0,0,0,0,0,0,1,synthetic_aug,general
+Okay so If the investment isn't flawless then it's a total failure.,0,0,0,0,0,0,0,1,synthetic_aug,general
+If moving cities isn't flawless then it's a total failure.,0,0,0,0,0,0,0,1,synthetic_aug,general
+"I keep thinking: I made one mistake on the trip, I ruined everything.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"Honestly, It's all or nothing with my startup idea, either perfect or I quit.",0,0,0,0,0,0,0,1,synthetic_aug,general
+"I made one mistake on the new phone, I ruined everything.",0,0,0,0,0,0,0,1,synthetic_aug,general
+Either the new job works completely or my whole year is wasted.,0,0,0,0,0,0,0,1,synthetic_aug,general
+"I'm not sure about the trip, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, I have some savings set aside, and I'm trying my presentation with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I have some savings set aside, and I'm trying the apartment with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm thinking about the new job, so I'll compare a few options and talk to my friend first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"This course went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I'm not sure about the exam, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I'm not sure about the apartment, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I have some savings set aside, and I'm trying my startup idea with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I'm not sure about the interview, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm thinking about moving cities, so I'll compare a few options and talk to my manager first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, The exam went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm thinking about moving cities, so I'll compare a few options and talk to my mentor first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I was nervous about moving cities, but I prepared and asked my professor for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I was nervous about the interview, but I prepared and asked my roommate for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I have some savings set aside, and I'm trying my startup idea with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm excited about this course, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so Maybe the apartment will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I was nervous about the investment, but I prepared and asked my teammate for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: Maybe the exam will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I was nervous about the trip, but I prepared and asked my friend for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I'm thinking about joining the gym, so I'll compare a few options and talk to my teammate first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I was nervous about the new job, but I prepared and asked my roommate for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I have some savings set aside, and I'm trying this course with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, I'm not sure about the apartment, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Maybe the new job will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: Maybe the new phone will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Moving cities went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, Maybe my thesis will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Maybe joining the gym will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I'm thinking about my startup idea, so I'll compare a few options and talk to my sister first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, Maybe the apartment will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm not sure about joining the gym, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, I'm excited about my presentation, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I'm thinking about the exam, so I'll compare a few options and talk to my teammate first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so My thesis went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I was nervous about this course, but I prepared and asked my professor for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I'm not sure about my diet plan, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm thinking about the new job, so I'll compare a few options and talk to my manager first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: Maybe the new job will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I'm thinking about this course, so I'll compare a few options and talk to my mentor first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, The apartment went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I'm thinking about joining the gym, so I'll compare a few options and talk to my mentor first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, I'm thinking about the apartment, so I'll compare a few options and talk to my manager first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm thinking about the new job, so I'll compare a few options and talk to my mentor first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm excited about my thesis, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I have some savings set aside, and I'm trying this course with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I'm excited about moving cities, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"The exam went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Joining the gym went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I'm excited about my diet plan, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I have some savings set aside, and I'm trying the new phone with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I'm thinking about my thesis, so I'll compare a few options and talk to my roommate first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, I was nervous about my thesis, but I prepared and asked my friend for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, Maybe the new job will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Maybe the new phone will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I'm excited about the trip, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I was nervous about the apartment, but I prepared and asked my sister for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"The group project went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I'm excited about the new phone, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so The new phone went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I'm not sure about the trip, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I'm not sure about the group project, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I'm excited about this course, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I'm excited about this course, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm thinking about the exam, so I'll compare a few options and talk to my roommate first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I have some savings set aside, and I'm trying joining the gym with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I was nervous about my startup idea, but I prepared and asked my roommate for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, Maybe my thesis will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"The investment went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm excited about the new phone, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so Maybe my diet plan will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm not sure about my diet plan, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I'm not sure about my presentation, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm excited about the interview, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Maybe my startup idea will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I was nervous about my presentation, but I prepared and asked my sister for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"The apartment went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm not sure about moving cities, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, I'm not sure about my startup idea, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: The exam went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I have some savings set aside, and I'm trying the group project with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, I'm excited about my thesis, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I was nervous about moving cities, but I prepared and asked my sister for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, I'm thinking about the interview, so I'll compare a few options and talk to my manager first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I was nervous about the investment, but I prepared and asked my teammate for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, I'm excited about the apartment, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I'm excited about moving cities, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I'm not sure about moving cities, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I have some savings set aside, and I'm trying the exam with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: Maybe this course will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I have some savings set aside, and I'm trying the interview with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"The new phone went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, I'm thinking about the investment, so I'll compare a few options and talk to my mentor first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so Maybe moving cities will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: My thesis went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I have some savings set aside, and I'm trying joining the gym with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I was nervous about the apartment, but I prepared and asked my manager for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I'm not sure about my presentation, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I was nervous about the group project, but I prepared and asked my professor for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I have some savings set aside, and I'm trying my presentation with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I'm excited about my diet plan, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, Maybe the group project will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I have some savings set aside, and I'm trying my presentation with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I was nervous about my diet plan, but I prepared and asked my teammate for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: Maybe my diet plan will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I'm not sure about my thesis, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm not sure about my startup idea, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I was nervous about the interview, but I prepared and asked my manager for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Maybe moving cities will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, My thesis went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I'm excited about the apartment, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Honestly, Maybe the trip will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I have some savings set aside, and I'm trying the new job with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, My diet plan went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so Maybe this course will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I'm excited about the investment, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I'm excited about my diet plan, and I've checked the costs and the risks.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: The trip went okay today, and I want to see what I can improve next time.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so I'm not sure about the new phone, so I'm going to gather more information before deciding.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Well, I have some savings set aside, and I'm trying my diet plan with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I have some savings set aside, and I'm trying my thesis with a small budget and a backup plan.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"Okay so Maybe the investment will work, maybe not, so I'll test it on a small scale first.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I keep thinking: I was nervous about my thesis, but I prepared and asked my teammate for feedback.",0,0,0,0,0,0,0,0,synthetic_aug,general
+"I want to be healthy, but I'm skipping meals again because of the apartment. Either the new phone works completely or my whole year is wasted.",0,0,0,1,0,0,0,1,synthetic_aug_multi,general
+"I'm sure the trip will work out, I just know it. I never get anything right on my startup idea.",0,1,0,0,1,0,0,0,synthetic_aug_multi,general
+"It rained on the day I started joining the gym, so it was clearly a bad idea. I want a calm life but I keep taking on the apartment and more projects.",1,0,0,1,0,0,0,0,synthetic_aug_multi,general
+"My friend tried my diet plan once and it worked, so it will definitely work for me. The group project is definitely the best option, I don't need to look at anything else.",1,1,0,0,0,0,0,0,synthetic_aug_multi,general
+"Nothing matters now that the exam went badly. I don't know what my sister actually wants, but I'll decide about moving cities today.",0,0,1,0,0,0,0,1,synthetic_aug_multi,general
+"I got one bad review on the new job, that proves I'm not good at this. I made one mistake on my thesis, I ruined everything.",1,0,0,0,0,0,0,1,synthetic_aug_multi,general
+"It's all or nothing with the new job, either perfect or I quit. I want a calm life but I keep taking on moving cities and more projects.",0,0,0,1,0,0,0,1,synthetic_aug_multi,general
+"I have a feeling my diet plan will be perfect, no need to check the details. It feels as if my presentation is hopeless, which is why I'm giving up.",0,1,0,0,0,0,1,0,synthetic_aug_multi,general
+"Everyone at work is against me on the exam. I need to save money, but I'm buying the expensive option for the new phone anyway.",0,0,0,1,1,0,0,0,synthetic_aug_multi,general
+"I don't need insurance for the exam, no way that fails. I feel that I'm a burden to everyone, so I probably am.",0,0,0,0,0,1,1,0,synthetic_aug_multi,general
+"I want a calm life but I keep taking on my thesis and more projects. I won't bother with a backup for my diet plan, what could go wrong?",0,0,0,1,0,1,0,0,synthetic_aug_multi,general
+"I didn't read the details about this course, it should be fine. It never works out when I try the interview.",0,0,1,0,1,0,0,0,synthetic_aug_multi,general
+"My friend looked away while I spoke, therefore they doesn't respect my ideas. I want to sleep early, however I'll keep working on the new phone till 3 am.",1,0,0,1,0,0,0,0,synthetic_aug_multi,general
+"I got one bad review on joining the gym, that proves I'm not good at this. Because I feel so anxious about the investment, it has to be dangerous.",1,0,0,0,0,0,1,0,synthetic_aug_multi,general
+"I'm sure moving cities will work out, I just know it. Either my thesis works completely or my whole year is wasted.",0,1,0,0,0,0,0,1,synthetic_aug_multi,general
+"I haven't checked the cost of the exam but I'm going to commit anyway. I feel like I'm stupid, so that's what I am.",0,0,1,0,0,0,1,0,synthetic_aug_multi,general
+"No one in my class cares about the trip. It's all or nothing with the exam, either perfect or I quit.",0,0,0,0,1,0,0,1,synthetic_aug_multi,general
+"I got one bad review on moving cities, that proves I'm not good at this. I want a calm life but I keep taking on the investment and more projects.",1,0,0,1,0,0,0,0,synthetic_aug_multi,general
+"It's a fact that the exam never fails, for sure. Because I feel so anxious about the group project, it has to be dangerous.",0,1,0,0,0,0,1,0,synthetic_aug_multi,general
+"It feels as if moving cities is hopeless, which is why I'm giving up. I never get anything right on the exam.",0,0,0,0,1,0,1,0,synthetic_aug_multi,general
+"Obviously my manager is wrong about the apartment, no doubt about it. I'm putting all my savings into the exam, there's no plan B and I'm not worried about the risk.",0,1,0,0,0,1,0,0,synthetic_aug_multi,general
+"I'm sure the apartment will work out, I just know it. It feels like my friend dislikes me, because I feel it in my gut.",0,1,0,0,0,0,1,0,synthetic_aug_multi,general
+"I want to be healthy, but I'm skipping meals again because of the interview. I made one mistake on my thesis, I ruined everything.",0,0,0,1,0,0,0,1,synthetic_aug_multi,general
+"I haven't talked to my sister about this course yet and I'm making the call. I'll skip testing the interview, it'll be fine and I have no fallback.",0,0,1,0,0,1,0,0,synthetic_aug_multi,general
+"No one in my class cares about the new job. My teammate didn't reply to my message, so he must be angry with me.",1,0,0,0,1,0,0,0,synthetic_aug_multi,general
+"Trust me, the trip is guaranteed to succeed. I want to sleep early, however I'll keep working on the new phone till 3 am.",0,1,0,1,0,0,0,0,synthetic_aug_multi,general
+"My teammate looked away while I spoke, therefore she doesn't respect my ideas. Without knowing the deadline for moving cities I'm going to pick one option now.",1,0,1,0,0,0,0,0,synthetic_aug_multi,general
+"I have a feeling my startup idea will be perfect, no need to check the details. Without knowing the deadline for the exam I'm going to pick one option now.",0,1,1,0,0,0,0,0,synthetic_aug_multi,general
+"I never get anything right on the investment. I feel that I'm a burden to everyone, so I probably am.",0,0,0,0,1,0,1,0,synthetic_aug_multi,general
+"I'll skip testing the interview, it'll be fine and I have no fallback. It feels as if the new phone is hopeless, which is why I'm giving up.",0,0,0,0,0,1,1,0,synthetic_aug_multi,general
+"Because I feel so anxious about the exam, it has to be dangerous. My thesis is definitely the best option, I don't need to look at anything else.",0,1,0,0,0,0,1,0,synthetic_aug_multi,general
+"I always mess up my diet plan. I don't need insurance for my startup idea, no way that fails.",0,0,0,0,1,1,0,0,synthetic_aug_multi,general
+"Nobody ever listens to me when I talk about my thesis. It feels like my mentor dislikes me, because I feel it in my gut.",0,0,0,0,1,0,1,0,synthetic_aug_multi,general
+If this course isn't flawless then it's a total failure. Without knowing the deadline for my thesis I'm going to pick one option now.,0,0,1,0,0,0,0,1,synthetic_aug_multi,general
+"Even though I said I'm exhausted, I'm signing up for the new job too. Without knowing the deadline for the interview I'm going to pick one option now.",0,0,1,1,0,0,0,0,synthetic_aug_multi,general
+"It rained on the day I started the group project, so it was clearly a bad idea. It feels as if my thesis is hopeless, which is why I'm giving up.",1,0,0,0,0,0,1,0,synthetic_aug_multi,general
+"Even though I said I'm exhausted, I'm signing up for my presentation too. I made one mistake on the group project, I ruined everything.",0,0,0,1,0,0,0,1,synthetic_aug_multi,general
+"I want to sleep early, however I'll keep working on the apartment till 3 am. It's a fact that the interview never fails, for sure.",0,1,0,1,0,0,0,0,synthetic_aug_multi,general
+"I'll skip testing the new phone, it'll be fine and I have no fallback. I need to save money, but I'm buying the expensive option for joining the gym anyway.",0,0,0,1,0,1,0,0,synthetic_aug_multi,general
+"I have a feeling the group project will be perfect, no need to check the details. I don't know what my professor actually wants, but I'll decide about my diet plan today.",0,1,1,0,0,0,0,0,synthetic_aug_multi,general

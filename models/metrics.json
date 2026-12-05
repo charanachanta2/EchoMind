@@ -1,0 +1,17 @@
+{
+  "emotion": {
+    "n_train_rows": 7958,
+    "eval_set": "GoEmotions official test split (real Reddit text, held out)",
+    "n_eval_rows": 1400,
+    "accuracy": 0.637,
+    "macro_f1": 0.638,
+    "note": "5-class chance level = 0.20. Template-only training scored ~0.25 on this same real test set."
+  },
+  "blind_spots": {
+    "n_train_rows": 614,
+    "n_human_eval_rows": 113,
+    "human_eval_micro_f1": 0.378,
+    "human_eval_macro_f1": 0.291,
+    "note": "Trained on synthetic rows only, scored on the team's hand-written rows (does it transfer?). Production model is refit on everything."
+  }
+}

@@ -1,0 +1,7 @@
+vaderSentiment
+scikit-learn
+faiss-cpu
+numpy
+scipy
+google-genai
+python-dotenv

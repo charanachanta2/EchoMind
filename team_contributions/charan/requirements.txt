@@ -1,0 +1,18 @@
+torch>=2.1.0
+torchaudio>=2.1.0
+transformers>=4.40.0
+datasets>=2.18.0
+accelerate>=0.28.0
+python-dotenv>=1.0.0
+soundfile>=0.12.1
+librosa>=0.10.1
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+tqdm>=4.66.0
+
+# --- Reasoning / intervention / response / memory / voice output ---
+google-genai>=0.3.0      # reasoning/llm_reasoner.py + tts/engine.py (needs GEMINI_API_KEY)
+simpleaudio>=1.0.4       # tts/engine.py: only needed for TTSEngine.speak() (live playback) on macOS/Linux; not needed on Windows or for speak_to_file()
+sentence-transformers>=2.7.0   # memory/store.py (optional)
+faiss-cpu>=1.8.0          # memory/store.py (optional)
